@@ -1,0 +1,239 @@
+{
+  "source": "github",
+  "label": "GitHub REST API",
+  "license": "GitHub API terms; repository metadata only",
+  "retrievedAt": "2026-12-01T17:02:53.465Z",
+  "status": "ok",
+  "skipped": null,
+  "notes": [
+    "authenticated with GITHUB_TOKEN"
+  ],
+  "errors": [],
+  "items": {
+    "claude-code": {
+      "repo": "anthropics/claude-code",
+      "stars": 157753,
+      "forks": 25132,
+      "pushedAt": "2026-12-01T07:23:19Z",
+      "archived": false,
+      "license": null,
+      "ownerType": "Organization"
+    },
+    "openai-codex": {
+      "repo": "openai/codex",
+      "stars": 136997,
+      "forks": 21703,
+      "pushedAt": "2026-12-01T16:54:56Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "hermes-agent": {
+      "repo": "NousResearch/hermes-agent",
+      "stars": 267471,
+      "forks": 60861,
+      "pushedAt": "2026-12-01T16:57:21Z",
+      "archived": false,
+      "license": "MIT",
+      "ownerType": "Organization"
+    },
+    "qwen-code": {
+      "repo": "QwenLM/qwen-code",
+      "stars": 31067,
+      "forks": 3597,
+      "pushedAt": "2026-12-01T17:02:01Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "n8n": {
+      "repo": "n8n-io/n8n",
+      "stars": 212742,
+      "forks": 61720,
+      "pushedAt": "2026-12-01T16:59:52Z",
+      "archived": false,
+      "license": "NOASSERTION",
+      "ownerType": "Organization"
+    },
+    "ragflow": {
+      "repo": "infiniflow/ragflow",
+      "stars": 95012,
+      "forks": 11460,
+      "pushedAt": "2026-12-01T14:40:29Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "coze-studio": {
+      "repo": "coze-dev/coze-studio",
+      "stars": 21840,
+      "forks": 3146,
+      "pushedAt": "2026-07-29T03:18:43Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "physical-intelligence": {
+      "repo": "Physical-Intelligence/openpi",
+      "stars": 14815,
+      "forks": 2676,
+      "pushedAt": "2026-08-24T16:27:13Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "nvidia-gr00t": {
+      "repo": "NVIDIA/Isaac-GR00T",
+      "stars": 8433,
+      "forks": 1552,
+      "pushedAt": "2026-11-17T22:53:19Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "unitree": {
+      "repo": "unitreerobotics/unitree_sdk2",
+      "stars": 1465,
+      "forks": 405,
+      "pushedAt": "2026-11-19T12:09:48Z",
+      "archived": false,
+      "license": "BSD-3-Clause",
+      "ownerType": "Organization"
+    },
+    "pytorch": {
+      "repo": "pytorch/pytorch",
+      "stars": 105845,
+      "forks": 30655,
+      "pushedAt": "2026-12-01T17:02:40Z",
+      "archived": false,
+      "license": "NOASSERTION",
+      "ownerType": "Organization"
+    },
+    "vllm": {
+      "repo": "vllm-project/vllm",
+      "stars": 97965,
+      "forks": 25555,
+      "pushedAt": "2026-12-01T16:46:07Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "paddlepaddle": {
+      "repo": "PaddlePaddle/Paddle",
+      "stars": 24152,
+      "forks": 6029,
+      "pushedAt": "2026-12-01T12:30:46Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "llama-factory": {
+      "repo": "hiyouga/LlamaFactory",
+      "stars": 76346,
+      "forks": 9427,
+      "pushedAt": "2026-12-01T09:58:55Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "User"
+    },
+    "hugging-face": {
+      "repo": "huggingface/transformers",
+      "stars": 169479,
+      "forks": 35361,
+      "pushedAt": "2026-12-01T17:02:26Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "ollama": {
+      "repo": "ollama/ollama",
+      "stars": 188736,
+      "forks": 19314,
+      "pushedAt": "2026-12-01T15:49:05Z",
+      "archived": false,
+      "license": "MIT",
+      "ownerType": "Organization"
+    },
+    "modelscope": {
+      "repo": "modelscope/modelscope",
+      "stars": 9236,
+      "forks": 987,
+      "pushedAt": "2026-11-26T07:03:22Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "langchain": {
+      "repo": "langchain-ai/langchain",
+      "stars": 150240,
+      "forks": 25218,
+      "pushedAt": "2026-12-01T16:54:26Z",
+      "archived": false,
+      "license": "MIT",
+      "ownerType": "Organization"
+    },
+    "mcp": {
+      "repo": "modelcontextprotocol/modelcontextprotocol",
+      "stars": 9804,
+      "forks": 1939,
+      "pushedAt": "2026-12-01T08:00:52Z",
+      "archived": false,
+      "license": "NOASSERTION",
+      "ownerType": "Organization"
+    },
+    "agentscope": {
+      "repo": "agentscope-ai/agentscope",
+      "stars": 36999,
+      "forks": 3965,
+      "pushedAt": "2026-12-01T11:17:51Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "label-studio": {
+      "repo": "HumanSignal/label-studio",
+      "stars": 28801,
+      "forks": 3808,
+      "pushedAt": "2026-12-01T17:00:38Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    },
+    "mineru": {
+      "repo": "opendatalab/MinerU",
+      "stars": 84596,
+      "forks": 6984,
+      "pushedAt": "2026-12-01T14:34:08Z",
+      "archived": false,
+      "license": "NOASSERTION",
+      "ownerType": "Organization"
+    },
+    "lm-eval-harness": {
+      "repo": "EleutherAI/lm-evaluation-harness",
+      "stars": 14567,
+      "forks": 3862,
+      "pushedAt": "2026-11-04T14:34:40Z",
+      "archived": false,
+      "license": "MIT",
+      "ownerType": "Organization"
+    },
+    "inspect-ai": {
+      "repo": "UKGovernmentBEIS/inspect_ai",
+      "stars": 3389,
+      "forks": 1001,
+      "pushedAt": "2026-12-01T17:01:26Z",
+      "archived": false,
+      "license": "MIT",
+      "ownerType": "Organization"
+    },
+    "opencompass": {
+      "repo": "open-compass/opencompass",
+      "stars": 7661,
+      "forks": 930,
+      "pushedAt": "2026-12-01T04:59:04Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "ownerType": "Organization"
+    }
+  }
+}
