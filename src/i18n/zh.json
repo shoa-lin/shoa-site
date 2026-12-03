@@ -8,8 +8,8 @@
   "language": { "label": "语言", "menu": "选择语言", "current": "当前语言" },
   "home": {
     "greeting": "你好，我是 Shoa Lin。",
-    "intro": "知识图谱研究员，曾任企业架构师，长期从事企业数字化转型。现专注 AI Agent 系统，研究方向为多 Agent 的组织与协作。",
-    "supporting": "这里放着我的文章、研究笔记，还有一份会反复翻看的收藏。",
+    "intro": "我是 Shoa Lin，知识图谱研究员，曾任企业架构师，长期从事企业数字化转型。现专注 AI Agent 系统，研究方向为多 Agent 的组织与协作。",
+    "supporting": "这是我的个人主页，收录文章、研究笔记，还有一份会反复翻看的收藏。",
     "interestsTitle": "关注方向",
     "interestsBody": "多 Agent 的组织与协作：如何分工、共享上下文、协调冲突，并构建可治理、可审计的系统。",
     "approachTitle": "工作方式",
@@ -17,9 +17,16 @@
     "latestTitle": "最近文章",
     "moreTitle": "更多"
   },
+  "person": {
+    "jobTitle": "知识图谱研究员",
+    "disambiguatingDescription": "知识图谱与 AI Agent 系统研究者 Shoa Lin 的个人主页（bydziwen.top）。",
+    "knowsAboutGraph": "知识图谱",
+    "knowsAboutAgents": "AI Agent 系统",
+    "knowsAboutCollaboration": "多 Agent 组织与协作"
+  },
   "about": {
     "title": "关于我",
-    "paragraphOne": "知识图谱研究员，曾任企业架构师，长期从事企业数字化转型。现专注 AI Agent 系统，研究方向为多 Agent 的组织与协作。",
+    "paragraphOne": "我是 Shoa Lin，知识图谱研究员，曾任企业架构师，长期从事企业数字化转型。现专注 AI Agent 系统，研究方向为多 Agent 的组织与协作。",
     "paragraphTwo": "模型能力只是起点。一个 Agent 系统是否可靠，取决于它如何调用工具、管理上下文、处理失败，以及它的产出能否被追溯和复核。",
     "backgroundTitle": "经历",
     "backgroundBody": "早年从事知识图谱研究，关注知识如何被结构化地表示与推理；后来转向企业架构，在大型企业的数字化转型中，处理业务、数据与系统之间的边界和协同。这两段经历塑造了我看待 Agent 的方式：先厘清结构与边界，再谈能力与规模。",

@@ -8,8 +8,8 @@
   "language": { "label": "Ngôn ngữ", "menu": "Chọn ngôn ngữ", "current": "Ngôn ngữ hiện tại" },
   "home": {
     "greeting": "Xin chào, tôi là Shoa Lin.",
-    "intro": "Là nhà nghiên cứu đồ thị tri thức và từng là kiến trúc sư doanh nghiệp, tôi có nhiều năm kinh nghiệm trong lĩnh vực chuyển đổi số doanh nghiệp. Hiện tôi tập trung vào hệ thống AI agent, với hướng nghiên cứu chính là tổ chức và cộng tác đa agent.",
-    "supporting": "Trang này tập hợp các bài viết, ghi chú nghiên cứu và danh sách đọc dài hạn của tôi.",
+    "intro": "Tôi là Shoa Lin, nhà nghiên cứu đồ thị tri thức và từng là kiến trúc sư doanh nghiệp, có nhiều năm kinh nghiệm trong lĩnh vực chuyển đổi số doanh nghiệp. Hiện tôi tập trung vào hệ thống AI agent, với hướng nghiên cứu chính là tổ chức và cộng tác đa agent.",
+    "supporting": "Đây là trang cá nhân của tôi, tập hợp các bài viết, ghi chú nghiên cứu và danh sách đọc dài hạn.",
     "interestsTitle": "Lĩnh vực quan tâm",
     "interestsBody": "Tổ chức và cộng tác đa agent: phân chia công việc, chia sẻ ngữ cảnh, điều phối xung đột và xây dựng hệ thống có thể quản trị, kiểm toán.",
     "approachTitle": "Cách tôi làm việc",
@@ -17,9 +17,16 @@
     "latestTitle": "Bài viết mới nhất",
     "moreTitle": "Thêm"
   },
+  "person": {
+    "jobTitle": "Nhà nghiên cứu đồ thị tri thức",
+    "disambiguatingDescription": "Trang cá nhân của Shoa Lin, nhà nghiên cứu đồ thị tri thức và hệ thống AI agent (bydziwen.top).",
+    "knowsAboutGraph": "Đồ thị tri thức",
+    "knowsAboutAgents": "Hệ thống AI agent",
+    "knowsAboutCollaboration": "Tổ chức và cộng tác đa agent"
+  },
   "about": {
     "title": "Giới thiệu",
-    "paragraphOne": "Là nhà nghiên cứu đồ thị tri thức và từng là kiến trúc sư doanh nghiệp, tôi có nhiều năm kinh nghiệm trong lĩnh vực chuyển đổi số doanh nghiệp. Hiện tôi tập trung vào hệ thống AI agent, với hướng nghiên cứu chính là tổ chức và cộng tác đa agent.",
+    "paragraphOne": "Tôi là Shoa Lin, nhà nghiên cứu đồ thị tri thức và từng là kiến trúc sư doanh nghiệp, có nhiều năm kinh nghiệm trong lĩnh vực chuyển đổi số doanh nghiệp. Hiện tôi tập trung vào hệ thống AI agent, với hướng nghiên cứu chính là tổ chức và cộng tác đa agent.",
     "paragraphTwo": "Năng lực của mô hình chỉ là điểm khởi đầu. Một hệ thống agent có đáng tin cậy hay không phụ thuộc vào cách nó gọi công cụ, quản lý ngữ cảnh, xử lý lỗi, và liệu kết quả của nó có thể được truy vết và kiểm chứng hay không.",
     "backgroundTitle": "Kinh nghiệm",
     "backgroundBody": "Những năm đầu, tôi nghiên cứu đồ thị tri thức, tập trung vào cách biểu diễn tri thức một cách có cấu trúc và suy luận trên đó. Sau đó, tôi chuyển sang kiến trúc doanh nghiệp, xử lý ranh giới và sự phối hợp giữa nghiệp vụ, dữ liệu và hệ thống trong quá trình chuyển đổi số của các doanh nghiệp lớn. Hai giai đoạn này định hình cách tôi tiếp cận agent: làm rõ cấu trúc và ranh giới trước, rồi mới bàn đến năng lực và quy mô.",

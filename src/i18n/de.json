@@ -8,8 +8,8 @@
   "language": { "label": "Sprache", "menu": "Sprache auswählen", "current": "Aktuelle Sprache" },
   "home": {
     "greeting": "Hallo, ich bin Shoa Lin.",
-    "intro": "Forscher im Bereich Wissensgraphen und ehemaliger Unternehmensarchitekt mit langjähriger Erfahrung in der digitalen Transformation von Unternehmen. Heute konzentriere ich mich auf KI-Agentensysteme; mein Forschungsschwerpunkt liegt auf der Organisation und Zusammenarbeit mehrerer Agenten.",
-    "supporting": "Diese Website sammelt meine Artikel, Forschungsnotizen und langfristige Leseliste.",
+    "intro": "Ich bin Shoa Lin, Forscher im Bereich Wissensgraphen und ehemaliger Unternehmensarchitekt mit langjähriger Erfahrung in der digitalen Transformation von Unternehmen. Heute konzentriere ich mich auf KI-Agentensysteme; mein Forschungsschwerpunkt liegt auf der Organisation und Zusammenarbeit mehrerer Agenten.",
+    "supporting": "Das ist meine persönliche Website: Artikel, Forschungsnotizen und eine langfristige Leseliste.",
     "interestsTitle": "Interessengebiete",
     "interestsBody": "Organisation und Zusammenarbeit mehrerer Agenten: Aufgabenteilung, gemeinsamer Kontext, Konfliktlösung und der Aufbau steuerbarer, prüfbarer Systeme.",
     "approachTitle": "Wie ich arbeite",
@@ -17,9 +17,16 @@
     "latestTitle": "Neueste Artikel",
     "moreTitle": "Außerdem"
   },
+  "person": {
+    "jobTitle": "Wissensgraph-Forscher",
+    "disambiguatingDescription": "Persönliche Website von Shoa Lin, Forscher für Wissensgraphen und KI-Agentensysteme (bydziwen.top).",
+    "knowsAboutGraph": "Wissensgraphen",
+    "knowsAboutAgents": "KI-Agentensysteme",
+    "knowsAboutCollaboration": "Organisation und Zusammenarbeit mehrerer Agenten"
+  },
   "about": {
     "title": "Über mich",
-    "paragraphOne": "Forscher im Bereich Wissensgraphen und ehemaliger Unternehmensarchitekt mit langjähriger Erfahrung in der digitalen Transformation von Unternehmen. Heute konzentriere ich mich auf KI-Agentensysteme; mein Forschungsschwerpunkt liegt auf der Organisation und Zusammenarbeit mehrerer Agenten.",
+    "paragraphOne": "Ich bin Shoa Lin, Forscher im Bereich Wissensgraphen und ehemaliger Unternehmensarchitekt mit langjähriger Erfahrung in der digitalen Transformation von Unternehmen. Heute konzentriere ich mich auf KI-Agentensysteme; mein Forschungsschwerpunkt liegt auf der Organisation und Zusammenarbeit mehrerer Agenten.",
     "paragraphTwo": "Die Leistungsfähigkeit eines Modells ist nur der Ausgangspunkt. Ob ein Agentensystem zuverlässig ist, hängt davon ab, wie es Werkzeuge aufruft, Kontext verwaltet und mit Fehlern umgeht – und ob sich seine Ergebnisse nachvollziehen und überprüfen lassen.",
     "backgroundTitle": "Hintergrund",
     "backgroundBody": "Meine Laufbahn begann in der Forschung zu Wissensgraphen, mit der Frage, wie sich Wissen strukturiert darstellen und für Schlussfolgerungen nutzen lässt. Später wechselte ich in die Unternehmensarchitektur und befasste mich im Rahmen der digitalen Transformation großer Unternehmen mit den Grenzen und dem Zusammenspiel von Geschäftsprozessen, Daten und Systemen. Beide Erfahrungen prägen meinen Blick auf Agenten: zuerst Struktur und Grenzen klären, dann über Fähigkeiten und Skalierung sprechen.",

@@ -13,6 +13,16 @@ function walk(directory, output = []) {
   return output;
 }
 
+function jsonLdNodes(html) {
+  return [...html.matchAll(/<script type="application\/ld\+json">([^<]+)<\/script>/g)]
+    .flatMap(([, raw]) => {
+      const data = JSON.parse(raw);
+      if (Array.isArray(data)) return data;
+      if (data["@graph"]) return data["@graph"];
+      return [data];
+    });
+}
+
 if (!existsSync(root)) throw new Error(`Missing build directory: ${root}`);
 const htmlFiles = walk(root);
 
@@ -38,6 +48,7 @@ for (const file of htmlFiles) {
     ["og description", /<meta property="og:description" content="[^"]+"/],
     ["og url", /<meta property="og:url" content="https:\/\/www\.bydziwen\.top\//],
     ["og image", /<meta property="og:image" content="https:\/\/www\.bydziwen\.top\//],
+    ["og site_name", /<meta property="og:site_name" content="Shoa Lin"/],
     ["twitter card", /<meta name="twitter:card" content="summary_large_image"/],
   ];
   for (const [label, pattern] of required) if (!pattern.test(html)) failures.push(`${path}: missing ${label}`);
@@ -62,14 +73,35 @@ for (const file of htmlFiles) {
   }
 
   const isLocaleHome = path === "index.html" || /^[a-z]{2}\/index\.html$/.test(path);
-  if (isLocaleHome && !/<script type="application\/ld\+json">[^<]*"@type":"Person"/.test(html)) {
-    failures.push(`${path}: missing Person JSON-LD`);
+  const isAbout = path === "about/index.html" || /^[a-z]{2}\/about\/index\.html$/.test(path);
+  if (isLocaleHome || isAbout) {
+    const nodes = jsonLdNodes(html);
+    const person = nodes.find((node) => node["@type"] === "Person");
+    if (!person) failures.push(`${path}: missing Person JSON-LD`);
+    else {
+      if (person.name !== "Shoa Lin") failures.push(`${path}: Person name should be Shoa Lin`);
+      if (person.givenName !== "Shoa" || person.familyName !== "Lin") failures.push(`${path}: Person is missing givenName/familyName`);
+      const sameAs = person.sameAs ?? [];
+      if (!sameAs.includes("https://github.com/shoa-lin")) failures.push(`${path}: Person sameAs missing GitHub`);
+      if (!sameAs.includes("https://x.com/pand_lin")) failures.push(`${path}: Person sameAs missing X`);
+      if (person.url !== "https://www.bydziwen.top/") failures.push(`${path}: Person url should be the official site`);
+    }
+    if (isLocaleHome && !nodes.some((node) => node["@type"] === "WebSite")) {
+      failures.push(`${path}: missing WebSite JSON-LD`);
+    }
+    if (isAbout && !nodes.some((node) => node["@type"] === "ProfilePage")) {
+      failures.push(`${path}: missing ProfilePage JSON-LD`);
+    }
   }
 
   const isArticle = /(?:^|\/)blog\/[^/]+\/index\.html$/.test(path) && !/(?:^|\/)blog\/index\.html$/.test(path);
   if (isArticle) {
-    if (!/<script type="application\/ld\+json">[^<]*"@type":"(?:Article|BlogPosting)"/.test(html)) {
+    const articleNodes = jsonLdNodes(html);
+    const posting = articleNodes.find((node) => node["@type"] === "Article" || node["@type"] === "BlogPosting");
+    if (!posting) {
       failures.push(`${path}: missing Article or BlogPosting JSON-LD`);
+    } else if (posting.author?.name === "Shoa Lin" && posting.author["@id"] !== "https://www.bydziwen.top/#shoa-lin") {
+      failures.push(`${path}: Shoa Lin author is missing the shared Person @id`);
     }
     if (!/<meta property="article:published_time" content="\d{4}-\d{2}-\d{2}T/.test(html)) {
       failures.push(`${path}: missing article:published_time`);

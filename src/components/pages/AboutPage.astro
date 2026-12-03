@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import { getDictionary, localeMeta, type Locale } from "../../lib/i18n";
+import { buildAboutJsonLd } from "../../lib/person";
 import { localizedPath } from "../../lib/routes";
 import PageLayout from "../../layouts/PageLayout.astro";
 import ArticleCard from "../ArticleCard.astro";
@@ -19,9 +20,11 @@ const relatedEntries = (await getCollection("blog", ({ data }) => (
   && data.translationStatus !== "draft"
   && relatedKeys.includes(data.translationKey)
 ))).sort((left, right) => relatedKeys.indexOf(left.data.translationKey) - relatedKeys.indexOf(right.data.translationKey));
+
+const aboutJsonLd = buildAboutJsonLd(locale, Astro.site ?? "https://www.bydziwen.top");
 ---
 
-<PageLayout locale={locale} path="/about" title={dictionary.about.title} description={dictionary.about.paragraphTwo}>
+<PageLayout locale={locale} path="/about" title={dictionary.about.title} description={dictionary.about.paragraphOne} jsonLd={aboutJsonLd}>
   <header class="page-intro">
     <h1>{dictionary.about.title}</h1>
     <div class="page-intro__body">

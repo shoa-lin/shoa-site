@@ -8,8 +8,8 @@
   "language": { "label": "Language", "menu": "Choose a language", "current": "Current language" },
   "home": {
     "greeting": "Hi, I'm Shoa Lin.",
-    "intro": "Knowledge-graph researcher and former enterprise architect with a background in enterprise digital transformation. Now building AI agent systems, with a focus on multi-agent organization and collaboration.",
-    "supporting": "This site collects my articles, research notes, and long-term reading list.",
+    "intro": "I'm Shoa Lin, a knowledge-graph researcher and former enterprise architect with a background in enterprise digital transformation. Now building AI agent systems, with a focus on multi-agent organization and collaboration.",
+    "supporting": "This is my personal site: articles, research notes, and a long-term reading list.",
     "interestsTitle": "Areas of interest",
     "interestsBody": "Multi-agent organization and collaboration: dividing work, sharing context, resolving conflicts, and building systems that can be governed and audited.",
     "approachTitle": "How I work",
@@ -17,9 +17,16 @@
     "latestTitle": "Latest writing",
     "moreTitle": "More"
   },
+  "person": {
+    "jobTitle": "Knowledge-graph researcher",
+    "disambiguatingDescription": "Personal site of Shoa Lin, a knowledge-graph and AI agent systems researcher (bydziwen.top).",
+    "knowsAboutGraph": "Knowledge graphs",
+    "knowsAboutAgents": "AI agent systems",
+    "knowsAboutCollaboration": "Multi-agent organization and collaboration"
+  },
   "about": {
     "title": "About",
-    "paragraphOne": "Knowledge-graph researcher and former enterprise architect with a background in enterprise digital transformation. Now building AI agent systems, with a focus on multi-agent organization and collaboration.",
+    "paragraphOne": "I'm Shoa Lin, a knowledge-graph researcher and former enterprise architect with a background in enterprise digital transformation. Now building AI agent systems, with a focus on multi-agent organization and collaboration.",
     "paragraphTwo": "Model capability is only the starting point. Whether an agent system is reliable depends on how it calls tools, manages context, and handles failure, and on whether its output can be traced and verified.",
     "backgroundTitle": "Background",
     "backgroundBody": "I began in knowledge-graph research, studying how knowledge can be represented and reasoned over in structured form. I later moved into enterprise architecture, working on the boundaries and coordination between business, data, and systems in the digital transformation of large enterprises. Both experiences shape how I approach agents: establish structure and boundaries first, then address capability and scale.",
