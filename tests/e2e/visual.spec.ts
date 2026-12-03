@@ -18,8 +18,9 @@ const corePages = [
 ] as const;
 
 function localizedPath(locale: Locale, suffix: string) {
-  if (locale === "zh") return suffix;
-  return suffix === "/" ? `/${locale}/` : `/${locale}${suffix}`;
+  const withSlash = suffix === "/" || suffix.endsWith("/") ? suffix : `${suffix}/`;
+  if (locale === "zh") return withSlash;
+  return withSlash === "/" ? `/${locale}/` : `/${locale}${withSlash}`;
 }
 
 function longestLocalizedPage(locale: Locale) {

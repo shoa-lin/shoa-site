@@ -1,7 +1,7 @@
 {
   "meta": {
-    "siteTitle": "Shoa Lin",
-    "siteDescription": "Site personnel de Shoa Lin. Chercheur en graphes de connaissances · Architecte d'entreprise · Systèmes d'agents IA, avec un accent sur l'organisation et la collaboration multi-agents."
+    "siteTitle": "Shoa Lin — Chercheur en graphes de connaissances & systèmes d'agents IA",
+    "siteDescription": "Site personnel de Shoa Lin. Chercheur en graphes de connaissances et ancien architecte d'entreprise, aujourd'hui dédié aux systèmes d'agents IA et à l'organisation multi-agents."
   },
   "nav": { "home": "Accueil", "about": "À propos", "blog": "Articles", "aiMap": "Carte IA", "comics": "Bandes dessinées", "food": "Cuisine", "favorites": "Sélection", "contact": "Contact" },
   "theme": { "label": "Thème", "toggle": "Basculer entre les thèmes clair et sombre", "light": "Clair", "dark": "Sombre", "system": "Système" },
@@ -25,6 +25,7 @@
     "backgroundBody": "J'ai d'abord mené des recherches sur les graphes de connaissances, en m'intéressant à la représentation structurée des connaissances et au raisonnement qu'elle permet. Je me suis ensuite tourné vers l'architecture d'entreprise, où j'ai traité, dans le cadre de la transformation numérique de grandes entreprises, les frontières et la coordination entre métiers, données et systèmes. Ces deux expériences ont façonné ma manière d'aborder les agents : clarifier d'abord la structure et les frontières, puis parler de capacités et d'échelle.",
     "interestsTitle": "Sujets actuels",
     "interestsBody": "Les systèmes d'agents IA, en particulier l'organisation et la collaboration multi-agents : comment répartir le travail, partager le contexte et arbitrer les conflits, et comment rendre l'ensemble du système gouvernable et auditable.",
+    "relatedTitle": "Textes connexes",
     "principlesTitle": "Principes de travail",
     "principleEvidenceTitle": "S'appuyer sur les faits",
     "principleEvidenceBody": "Les jugements reposent sur des données, des journaux et des résultats d'exécution réels, et non sur des impressions.",

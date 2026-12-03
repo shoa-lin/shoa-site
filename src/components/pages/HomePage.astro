@@ -5,12 +5,24 @@ import portrait from "../../assets/avatar/profile.jpg";
 import ArticleCard from "../ArticleCard.astro";
 import { profile } from "../../data/profile";
 import { getDictionary, localeMeta, type Locale } from "../../lib/i18n";
-import { localizedPath } from "../../lib/routes";
+import { canonicalUrl, localizedPath } from "../../lib/routes";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const dictionary = getDictionary(locale);
+// Person markup for the site's own entity page, per https://schema.org/Person and Google's
+// guidance for identifying a page's author/owner; sameAs links the public profiles that
+// confirm it's the same Shoa Lin.
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  url: canonicalUrl(locale, "/"),
+  image: new URL(profile.avatar, Astro.site).href,
+  description: dictionary.home.intro,
+  sameAs: [profile.github, profile.x],
+};
 const dateFormatter = new Intl.DateTimeFormat(localeMeta[locale].htmlLang, { dateStyle: "medium" });
 const latestPublications = (await getCollection("blog", ({ data }) => (
   data.locale === locale
@@ -19,13 +31,14 @@ const latestPublications = (await getCollection("blog", ({ data }) => (
   .sort((left, right) => right.data.publishedAt.valueOf() - left.data.publishedAt.valueOf())
   .slice(0, 3);
 const moreLinks = [
+  { href: localizedPath(locale, "/ai-map"), title: dictionary.aiMap.title, description: dictionary.aiMap.description },
   { href: localizedPath(locale, "/comics"), title: dictionary.comics.title, description: dictionary.comics.description },
   { href: localizedPath(locale, "/food"), title: dictionary.food.title, description: dictionary.food.description },
   { href: localizedPath(locale, "/favorites"), title: dictionary.favorites.title, description: dictionary.favorites.description },
 ];
 ---
 
-<BaseLayout locale={locale} path="/" description={dictionary.meta.siteDescription}>
+<BaseLayout locale={locale} path="/" description={dictionary.meta.siteDescription} jsonLd={personJsonLd}>
   <section class="home-hero">
     <div class="home-hero__copy">
       <h1>{dictionary.home.greeting}</h1>
@@ -65,6 +78,7 @@ const moreLinks = [
           title={entry.data.title}
           description={entry.data.description}
           date={dateFormatter.format(entry.data.publishedAt)}
+          dateTime={entry.data.publishedAt.toISOString()}
           category={dictionary.blog.categories[entry.data.category]}
         />
       ))}

@@ -1,10 +1,24 @@
 ---
-import { getDictionary, type Locale } from "../../lib/i18n";
+import { getCollection } from "astro:content";
+import { getDictionary, localeMeta, type Locale } from "../../lib/i18n";
+import { localizedPath } from "../../lib/routes";
 import PageLayout from "../../layouts/PageLayout.astro";
+import ArticleCard from "../ArticleCard.astro";
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const dictionary = getDictionary(locale);
+const dateFormatter = new Intl.DateTimeFormat(localeMeta[locale].htmlLang, { dateStyle: "medium" });
+const relatedKeys = [
+  "jev-system-one-decision-layer",
+  "agent-memory-multitenancy",
+  "agent-permission-context",
+];
+const relatedEntries = (await getCollection("blog", ({ data }) => (
+  data.locale === locale
+  && data.translationStatus !== "draft"
+  && relatedKeys.includes(data.translationKey)
+))).sort((left, right) => relatedKeys.indexOf(left.data.translationKey) - relatedKeys.indexOf(right.data.translationKey));
 ---
 
 <PageLayout locale={locale} path="/about" title={dictionary.about.title} description={dictionary.about.paragraphTwo}>
@@ -26,6 +40,28 @@ const dictionary = getDictionary(locale);
       <p>{dictionary.about.interestsBody}</p>
     </article>
   </section>
+
+  {relatedEntries.length > 0 && (
+    <section class="editorial-section about-related">
+      <h2>{dictionary.about.relatedTitle}</h2>
+      <div>
+        {relatedEntries.map((entry) => (
+          <ArticleCard
+            href={localizedPath(locale, `/blog/${entry.data.translationKey}`)}
+            title={entry.data.title}
+            description={entry.data.description}
+            date={dateFormatter.format(entry.data.publishedAt)}
+            dateTime={entry.data.publishedAt.toISOString()}
+            category={dictionary.blog.categories[entry.data.category]}
+          />
+        ))}
+      </div>
+      <p class="inline-links">
+        <a href={localizedPath(locale, "/blog")}>{dictionary.nav.blog}</a>
+        <a href={localizedPath(locale, "/ai-map")}>{dictionary.nav.aiMap}</a>
+      </p>
+    </section>
+  )}
 
   <section class="editorial-section principles-section">
     <h2>{dictionary.about.principlesTitle}</h2>

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "siteTitle": "Shoa Lin",
-    "siteDescription": "Trang cá nhân của Shoa Lin. Nhà nghiên cứu đồ thị tri thức · Kiến trúc sư doanh nghiệp · Hệ thống AI agent, tập trung vào tổ chức và cộng tác đa agent."
+    "siteTitle": "Shoa Lin — Nhà nghiên cứu đồ thị tri thức & Hệ thống AI Agent",
+    "siteDescription": "Trang cá nhân của Shoa Lin. Nhà nghiên cứu đồ thị tri thức và từng là kiến trúc sư doanh nghiệp, hiện tập trung vào hệ thống AI agent và tổ chức, cộng tác đa agent."
   },
   "nav": { "home": "Trang chủ", "about": "Giới thiệu", "blog": "Bài viết", "aiMap": "Bản đồ AI", "comics": "Truyện tranh", "food": "Ẩm thực", "favorites": "Yêu thích", "contact": "Liên hệ" },
   "theme": { "label": "Giao diện", "toggle": "Chuyển đổi giữa giao diện sáng và tối", "light": "Sáng", "dark": "Tối", "system": "Hệ thống" },
@@ -25,6 +25,7 @@
     "backgroundBody": "Những năm đầu, tôi nghiên cứu đồ thị tri thức, tập trung vào cách biểu diễn tri thức một cách có cấu trúc và suy luận trên đó. Sau đó, tôi chuyển sang kiến trúc doanh nghiệp, xử lý ranh giới và sự phối hợp giữa nghiệp vụ, dữ liệu và hệ thống trong quá trình chuyển đổi số của các doanh nghiệp lớn. Hai giai đoạn này định hình cách tôi tiếp cận agent: làm rõ cấu trúc và ranh giới trước, rồi mới bàn đến năng lực và quy mô.",
     "interestsTitle": "Mối quan tâm hiện tại",
     "interestsBody": "Hệ thống AI agent, đặc biệt là tổ chức và cộng tác đa agent: phân chia công việc ra sao, chia sẻ ngữ cảnh thế nào, điều phối xung đột như thế nào, và làm sao để toàn bộ hệ thống có thể quản trị và kiểm toán được.",
+    "relatedTitle": "Bài viết liên quan",
     "principlesTitle": "Nguyên tắc làm việc",
     "principleEvidenceTitle": "Dựa trên sự thật",
     "principleEvidenceBody": "Mọi đánh giá dựa trên dữ liệu, nhật ký và kết quả vận hành thực tế, không dựa vào cảm tính.",

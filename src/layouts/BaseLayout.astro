@@ -20,6 +20,9 @@ interface Props {
   jsonLd?: Record<string, unknown>;
   navigationPath?: string;
   availableLocales?: Locale[];
+  publishedTime?: string;
+  modifiedTime?: string;
+  authorName?: string;
 }
 
 const {
@@ -32,6 +35,9 @@ const {
   jsonLd,
   navigationPath = path,
   availableLocales,
+  publishedTime,
+  modifiedTime,
+  authorName,
 } = Astro.props;
 const dictionary = getDictionary(locale);
 const resolvedTitle = title ? `${title} | Shoa Lin` : dictionary.meta.siteTitle;
@@ -73,6 +79,9 @@ const rssHref = localizedPath(locale, "/rss.xml");
     <meta property="og:url" content={seo.canonical} />
     <meta property="og:image" content={new URL(image, Astro.site)} />
     <meta property="og:locale" content={seo.openGraphLocale} />
+    {article && publishedTime && <meta property="article:published_time" content={publishedTime} />}
+    {article && modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
+    {article && authorName && <meta property="article:author" content={authorName} />}
     <meta name="twitter:card" content="summary_large_image" />
     {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
     <title>{seo.title}</title>

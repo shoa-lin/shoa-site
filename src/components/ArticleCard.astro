@@ -4,16 +4,17 @@ interface Props {
   title: string;
   description: string;
   date: string;
+  dateTime: string;
   category: string;
   categoryKey?: string;
 }
 
-const { href, title, description, date, category, categoryKey } = Astro.props;
+const { href, title, description, date, dateTime, category, categoryKey } = Astro.props;
 ---
 
 <article class="article-card" data-category={categoryKey}>
   <div class="article-card__meta">
-    <time datetime={date}>{date}</time>
+    <time datetime={dateTime}>{date}</time>
     <span>{category}</span>
   </div>
   <h2><a href={href}>{title}</a></h2>
