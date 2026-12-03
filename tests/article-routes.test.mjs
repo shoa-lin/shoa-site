@@ -28,6 +28,7 @@ const approvedGroups = new Set([
   "blog:gpt-6-astra-codex-harness",
   "blog:rsi-verification",
   "blog:agent-memory-multitenancy",
+  "blog:how-claude-code-team-thinks-about-verification",
   "favorites:fix-your-life-in-one-day",
 ]);
 const approvedBlogIds = new Set([...approvedGroups]

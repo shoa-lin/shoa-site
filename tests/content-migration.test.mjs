@@ -29,7 +29,7 @@ const multilingualApprovedGroups = [
   "favorites:fix-your-life-in-one-day",
 ];
 // Published in Chinese first; other locales are added after the author reviews the zh version.
-const chineseOnlyApprovedGroups = ["blog:agent-memory-multitenancy"];
+const chineseOnlyApprovedGroups = ["blog:agent-memory-multitenancy", "blog:how-claude-code-team-thinks-about-verification"];
 const expectedStructure = {
   "blog:fable-5-1-prompt-harness-evolution": { headings: 19, images: 0, codeFences: 6, tables: 1, links: 6 },
   "blog:getting-started-with-loops": { headings: 8, images: 4, codeFences: 8, tables: 1, links: 9 },
@@ -51,6 +51,7 @@ const expectedStructure = {
   "blog:gpt-6-astra-codex-harness": { headings: 10, images: 0, codeFences: 6, tables: 1, links: 12 },
   "blog:rsi-verification": { headings: 5, images: 2, codeFences: 0, tables: 0, links: 9 },
   "blog:agent-memory-multitenancy": { headings: 6, images: 2, codeFences: 0, tables: 0, links: 0 },
+  "blog:how-claude-code-team-thinks-about-verification": { headings: 15, images: 3, codeFences: 0, tables: 0, links: 16 },
   "favorites:fix-your-life-in-one-day": { headings: 0, images: 0, codeFences: 0, tables: 0, links: 0 },
 };
 const loopsImages = [
@@ -196,12 +197,71 @@ test("the approved Favorite remains a concise public editorial summary", () => {
   assert.ok(favorite.body.length < 1200);
 });
 
-test("Chinese-only approved groups publish exactly one reviewed zh original", () => {
+test("Chinese-only approved groups publish exactly one reviewed zh edition", () => {
   for (const key of chineseOnlyApprovedGroups) {
     const group = allPublishedEntries.filter((entry) => groupKey(entry) === key);
     assert.equal(group.length, 1, `${key}: expected only the zh file`);
     assert.equal(group[0].data.locale, "zh", `${key}: locale`);
     assert.equal(group[0].pathLocale, "zh", `${key}: path locale`);
     assert.equal(publicationStatus(group[0]), "reviewed", `${key}: status`);
+  }
+});
+
+test("the Claude Code verification article is a reviewed Chinese translation with original images and credit", () => {
+  const key = "blog:how-claude-code-team-thinks-about-verification";
+  const article = entries.find((entry) => groupKey(entry) === key && entry.data.locale === "zh");
+
+  assert.ok(article);
+  assert.equal(article.data.title, "Claude Code 团队如何看待验证");
+  assert.equal(article.data.category, "evaluation");
+  assert.equal(article.data.sourceLocale, "en");
+  assert.equal(article.data.sourceAuthor, "Addy Osmani");
+  assert.equal(article.data.sourceUrl, "https://x.com/addyosmani/status/2122590683055993308");
+  assert.equal(article.data.contentType, "translation");
+  assert.equal(article.data.translationStatus, "reviewed");
+  assert.equal(article.data.publishedAt, "2026-11-17");
+  assert.equal(article.data.updatedAt, "2026-11-17");
+  assert.notEqual(article.data.sourceAuthor, "Shoa Lin");
+
+  const signature = structureSignature(article.body);
+  assert.equal(signature.headings.includes(1), false);
+  assert.deepEqual(structureCounts(signature), expectedStructure[key]);
+  assert.deepEqual(
+    signature.images.map((image) => image.target),
+    [
+      "/assets/blog/how-claude-code-team-thinks-about-verification/cover.jpg",
+      "/assets/blog/how-claude-code-team-thinks-about-verification/e2e-vs-unit.jpg",
+      "/assets/blog/how-claude-code-team-thinks-about-verification/pangram.png",
+    ],
+  );
+  assert.equal(signature.images[1].headingIndex, 1);
+  assert.equal(signature.images[2].headingIndex, 14);
+  assert.match(article.body, /译自 Addy Osmani/);
+  assert.match(article.body, /How the Claude Code team thinks about verification/);
+  assert.match(article.body, /~90%|约 90%/);
+  assert.match(article.body, /最多提高 10 分/);
+  assert.match(
+    article.body,
+    /### 端到端测试[\s\S]*e2e-vs-unit\.jpg[\s\S]*虽然单元测试更快/,
+  );
+  assert.match(
+    article.body,
+    /## 好的测试，带来好的结果[\s\S]*pangram\.png/,
+  );
+  for (const url of [
+    "https://code.claude.com/docs/en/hooks",
+    "https://claude.com/resources/articles/ai-code-migration",
+    "https://chromedevtools.github.io/devtools-protocol/",
+    "https://code.claude.com/docs/en/code-review-pull-requests",
+    "https://code.claude.com/docs/en/code-review-customize",
+    "https://claude.dev/blog/solving-code-review-at-anthropic/",
+    "https://code.claude.com/docs/en/goal",
+    "https://fast-check.dev/",
+    "https://hypothesis.readthedocs.io/en/latest/",
+    "https://claude.com/blog/building-verification-loops-in-claude-code-with-skills",
+    "https://claude.com/blog/claude-managed-agents",
+    "https://proptest-rs.github.io/proptest/",
+  ]) {
+    assert.equal(signature.externalLinks.includes(url), true, url);
   }
 });
