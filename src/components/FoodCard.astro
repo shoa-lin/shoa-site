@@ -4,6 +4,7 @@ interface Props {
   title: string;
   description: string;
   date: string;
+  dateTime: string;
   coverImage: string;
   city?: string;
   cuisine?: string[];
@@ -11,7 +12,7 @@ interface Props {
   pricePerPerson?: number;
 }
 
-const { href, title, description, date, coverImage, city, cuisine = [], rating, pricePerPerson } = Astro.props;
+const { href, title, description, date, dateTime, coverImage, city, cuisine = [], rating, pricePerPerson } = Astro.props;
 const metaParts = [
   city,
   cuisine.join("、"),
@@ -26,7 +27,7 @@ const metaParts = [
   </a>
   <div class="food-card__body">
     <div class="food-card__meta">
-      <time datetime={date}>{date}</time>
+      <time datetime={dateTime}>{date}</time>
       {metaParts.map((part) => <span>{part}</span>)}
     </div>
     <h2><a href={href}>{title}</a></h2>

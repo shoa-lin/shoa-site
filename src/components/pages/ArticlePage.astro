@@ -1,7 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from "astro:content";
 import { getDictionary, localeMeta, type Locale } from "../../lib/i18n";
-import { localizedPath } from "../../lib/routes";
+import { canonicalUrl, localizedPath } from "../../lib/routes";
 import ArticleLayout from "../../layouts/ArticleLayout.astro";
 import ArticleLikes from "../ArticleLikes.astro";
 import MobileArticleToc from "../MobileArticleToc.astro";
@@ -16,30 +16,54 @@ const dictionary = getDictionary(locale);
 const { Content, headings } = await render(entry);
 const dateFormatter = new Intl.DateTimeFormat(localeMeta[locale].htmlLang, { dateStyle: "medium" });
 const visibleHeadings = headings.filter((heading) => heading.depth === 2 || heading.depth === 3);
+const path = `/blog/${entry.data.translationKey}`;
+const canonical = canonicalUrl(locale, path);
+const publishedTime = entry.data.publishedAt.toISOString();
+const modifiedTime = entry.data.updatedAt.toISOString();
+const showUpdated = entry.data.updatedAt.valueOf() !== entry.data.publishedAt.valueOf();
+const isOriginal = entry.data.contentType === "original";
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Article",
+  "@type": "BlogPosting",
   headline: entry.data.title,
   description: entry.data.description,
-  datePublished: entry.data.publishedAt.toISOString(),
-  dateModified: entry.data.updatedAt.toISOString(),
+  datePublished: publishedTime,
+  dateModified: modifiedTime,
   inLanguage: localeMeta[locale].htmlLang,
-  author: { "@type": "Person", name: entry.data.sourceAuthor },
-  mainEntityOfPage: `https://www.bydziwen.top${localizedPath(locale, `/blog/${entry.data.translationKey}`)}`,
+  author: {
+    "@type": "Person",
+    name: entry.data.sourceAuthor,
+    ...(isOriginal ? { url: canonicalUrl(locale, "/") } : {}),
+  },
+  url: canonical,
+  image: new URL("/assets/avatar/profile.jpg", Astro.site).href,
+  mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
+  ...(!isOriginal ? { isBasedOn: entry.data.sourceUrl } : {}),
 };
 const availableLocales = (await getCollection("blog", ({ data }) => (
   data.translationKey === entry.data.translationKey && data.translationStatus !== "draft"
 ))).map((translation) => translation.data.locale);
 if (entry.data.translationStatus === "draft") availableLocales.push(locale);
+const siblings = (await getCollection("blog", ({ data }) => (
+  data.locale === locale
+  && (data.translationStatus !== "draft" || entry.data.translationKey === data.translationKey)
+)))
+  .sort((left, right) => left.data.publishedAt.valueOf() - right.data.publishedAt.valueOf());
+const siblingIndex = siblings.findIndex((item) => item.data.translationKey === entry.data.translationKey);
+const previousEntry = siblingIndex > 0 ? siblings[siblingIndex - 1] : undefined;
+const nextEntry = siblingIndex >= 0 && siblingIndex < siblings.length - 1 ? siblings[siblingIndex + 1] : undefined;
 ---
 
 <ArticleLayout
   locale={locale}
-  path={`/blog/${entry.data.translationKey}`}
+  path={path}
   title={entry.data.title}
   description={entry.data.description}
   jsonLd={jsonLd}
   availableLocales={availableLocales}
+  publishedTime={publishedTime}
+  modifiedTime={modifiedTime}
+  authorName={entry.data.sourceAuthor}
 >
   <article>
     <header class="article-header">
@@ -48,7 +72,10 @@ if (entry.data.translationStatus === "draft") availableLocales.push(locale);
       <h1>{entry.data.title}</h1>
       <p class="article-header__description">{entry.data.description}</p>
       <dl class="article-meta">
-        <div><dt>{dictionary.article.published}</dt><dd>{dateFormatter.format(entry.data.publishedAt)}</dd></div>
+        <div><dt>{dictionary.article.published}</dt><dd><time datetime={publishedTime}>{dateFormatter.format(entry.data.publishedAt)}</time></dd></div>
+        {showUpdated && (
+          <div><dt>{dictionary.article.updated}</dt><dd><time datetime={modifiedTime}>{dateFormatter.format(entry.data.updatedAt)}</time></dd></div>
+        )}
         <div><dt>{dictionary.article.author}</dt><dd>{entry.data.sourceAuthor}</dd></div>
         <div><dt>{dictionary.article.source}</dt><dd><a href={entry.data.sourceUrl} rel="noopener noreferrer">{new URL(entry.data.sourceUrl).hostname}</a></dd></div>
       </dl>
@@ -72,6 +99,22 @@ if (entry.data.translationStatus === "draft") availableLocales.push(locale);
       </div>
     </div>
     <ArticleLikes locale={locale} slug={entry.data.translationKey} />
+    {(previousEntry || nextEntry) && (
+      <nav class="article-pager">
+        {previousEntry && (
+          <a class="article-pager__link" rel="prev" href={localizedPath(locale, `/blog/${previousEntry.data.translationKey}`)}>
+            <span>{dictionary.article.previous}</span>
+            <strong>{previousEntry.data.title}</strong>
+          </a>
+        )}
+        {nextEntry && (
+          <a class="article-pager__link" rel="next" href={localizedPath(locale, `/blog/${nextEntry.data.translationKey}`)}>
+            <span>{dictionary.article.next}</span>
+            <strong>{nextEntry.data.title}</strong>
+          </a>
+        )}
+      </nav>
+    )}
     {
       visibleHeadings.length >= 3 && (
         <MobileArticleToc

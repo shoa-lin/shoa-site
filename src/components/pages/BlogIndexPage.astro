@@ -39,6 +39,7 @@ const legacyRoutes = Object.fromEntries(entries.map((entry) => [
         title={entry.data.title}
         description={entry.data.description}
         date={dateFormatter.format(entry.data.publishedAt)}
+        dateTime={entry.data.publishedAt.toISOString()}
         category={dictionary.blog.categories[entry.data.category]}
         categoryKey={entry.data.category}
       />

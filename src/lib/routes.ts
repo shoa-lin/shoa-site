@@ -9,15 +9,24 @@ function splitSuffix(path: string): { pathname: string; suffix: string } {
     : { pathname: path.slice(0, index), suffix: path.slice(index) };
 }
 
+// The sitemap and the server's own 301s are trailing-slash: /about/, not /about. Routes without
+// a file extension get a trailing slash so canonical, hreflang, og:url, and internal links agree
+// with the URLs crawlers actually land on, instead of bouncing through a redirect. File-like
+// paths (e.g. /rss.xml) keep their exact form.
 function normalizePath(path: string): string {
   if (!path || path === "/") return "/";
-  return `/${path.replace(/^\/+|\/+$/g, "")}`;
+  const trimmed = `/${path.replace(/^\/+|\/+$/g, "")}`;
+  return /\.[a-z0-9]+$/i.test(trimmed) ? trimmed : `${trimmed}/`;
 }
 
 export function localizedPath(locale: string, path: string): string {
   assertLocale(locale);
   const { pathname, suffix } = splitSuffix(path);
   const normalized = normalizePath(pathname);
+  // Astro only special-cases the literal top-level src/pages/404.astro (the unprefixed zh
+  // route) into a flat /404.html, for static hosts that look for it there; every other
+  // locale's src/pages/[locale]/404.astro still builds an ordinary /<locale>/404/ directory.
+  if (locale === "zh" && normalized === "/404/") return `/404${suffix}`;
   if (locale === "zh") return `${normalized}${suffix}`;
   if (normalized === "/") return `/${locale}/${suffix}`;
   return `/${locale}${normalized}${suffix}`;

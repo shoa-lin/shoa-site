@@ -25,6 +25,7 @@ const entries = (await getCollection("food", ({ data }) => data.locale === local
         title={entry.data.title}
         description={entry.data.description}
         date={dateFormatter.format(entry.data.publishedAt)}
+        dateTime={entry.data.publishedAt.toISOString()}
         coverImage={entry.data.coverImage}
         city={entry.data.city}
         cuisine={entry.data.cuisine}

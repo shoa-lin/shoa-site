@@ -51,10 +51,10 @@ export async function blogFeed(locale: Locale, site: URL): Promise<Response> {
       foloChallenge(locale),
     ].join(""),
     items: entries.map((entry) => {
-      // A site-relative link lets @astrojs/rss add the trailing slash, which keeps every <guid>
-      // identical to earlier builds, so subscribers never see old articles again as new ones.
+      // localizedPath already carries the trailing slash, which keeps every <guid> identical to
+      // earlier builds, so subscribers never see old articles again as new ones.
       const path = localizedPath(locale, `/blog/${entry.data.translationKey}`);
-      const link = new URL(`${path}/`, site).href;
+      const link = new URL(path, site).href;
       const body = absoluteUrls(entry.rendered?.html ?? "", site);
       return {
         title: entry.data.title,

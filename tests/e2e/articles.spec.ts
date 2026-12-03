@@ -16,7 +16,7 @@ function staticTranslationLocales(slug: string) {
 }
 
 function articlePath(locale: (typeof locales)[number], slug: string) {
-  return locale === "zh" ? `/blog/${slug}` : `/${locale}/blog/${slug}`;
+  return locale === "zh" ? `/blog/${slug}/` : `/${locale}/blog/${slug}/`;
 }
 
 function staticPublishedSources(collection: "blog" | "favorites", locale = "zh") {
@@ -68,11 +68,11 @@ test("Blog category controls are localized, keyboard reachable, and preserve loc
     expect(await page.locator(`.article-card[data-category="${category}"]`).count()).toBeGreaterThan(0);
   }
   expect(await developmentCards.count()).toBeGreaterThan(0);
-  await expect(development).toHaveAttribute("href", "/blog?category=development");
+  await expect(development).toHaveAttribute("href", "/blog/?category=development");
   await development.focus();
   await expect(development).toBeFocused();
   await page.keyboard.press("Enter");
-  await expect(page).toHaveURL(/\/blog\?category=development$/);
+  await expect(page).toHaveURL(/\/blog\/?\?category=development$/);
   await expect(development).toHaveAttribute("aria-current", "page");
   const visibleCategories = await page.locator(".article-card:visible").evaluateAll((cards) => (
     cards.map((card) => card.getAttribute("data-category"))

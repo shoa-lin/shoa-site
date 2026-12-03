@@ -52,9 +52,31 @@ for (const file of htmlFiles) {
       : [join(root, clean, "index.html"), join(root, `${clean}.html`)];
     if (!candidates.some((target) => existsSync(target))) failures.push(`${path}: hreflang ${lang} points to missing ${href}`);
   }
+  const canonical = /<link rel="canonical" href="(https:\/\/www\.bydziwen\.top[^"]*)"/.exec(html)?.[1];
+  const ogUrl = /<meta property="og:url" content="(https:\/\/www\.bydziwen\.top[^"]*)"/.exec(html)?.[1];
+  for (const [label, href] of [["canonical", canonical], ["og:url", ogUrl], ...alternates.map(([, lang, href]) => [`hreflang ${lang}`, `https://www.bydziwen.top${href}`])]) {
+    if (!href) continue;
+    const pathname = new URL(href).pathname;
+    const isFile = /\.[a-z0-9]+$/i.test(pathname) || pathname === "/404";
+    if (!isFile && !pathname.endsWith("/")) failures.push(`${path}: ${label} is missing a trailing slash (${href})`);
+  }
+
+  const isLocaleHome = path === "index.html" || /^[a-z]{2}\/index\.html$/.test(path);
+  if (isLocaleHome && !/<script type="application\/ld\+json">[^<]*"@type":"Person"/.test(html)) {
+    failures.push(`${path}: missing Person JSON-LD`);
+  }
+
   const isArticle = /(?:^|\/)blog\/[^/]+\/index\.html$/.test(path) && !/(?:^|\/)blog\/index\.html$/.test(path);
-  if (isArticle && !/<script type="application\/ld\+json">[^<]*"@type":"Article"/.test(html)) {
-    failures.push(`${path}: missing Article JSON-LD`);
+  if (isArticle) {
+    if (!/<script type="application\/ld\+json">[^<]*"@type":"(?:Article|BlogPosting)"/.test(html)) {
+      failures.push(`${path}: missing Article or BlogPosting JSON-LD`);
+    }
+    if (!/<meta property="article:published_time" content="\d{4}-\d{2}-\d{2}T/.test(html)) {
+      failures.push(`${path}: missing article:published_time`);
+    }
+    if (!/<time datetime="\d{4}-\d{2}-\d{2}T/.test(html)) {
+      failures.push(`${path}: missing ISO <time datetime>`);
+    }
   }
 }
 

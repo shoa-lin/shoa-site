@@ -15,6 +15,8 @@ const { locale, entry } = Astro.props;
 const dictionary = getDictionary(locale);
 const { Content } = await render(entry);
 const dateFormatter = new Intl.DateTimeFormat(localeMeta[locale].htmlLang, { dateStyle: "medium" });
+const publishedTime = entry.data.publishedAt.toISOString();
+const modifiedTime = entry.data.updatedAt.toISOString();
 const location = [entry.data.city, entry.data.area].filter((part): part is string => Boolean(part)).join(" · ");
 const mapQuery = entry.data.address
   ? entry.data.mapQuery || [entry.data.title, entry.data.address].filter(Boolean).join(" ")
@@ -30,6 +32,9 @@ const availableLocales = (await getCollection("food", ({ data }) => (
   title={entry.data.title}
   description={entry.data.description}
   availableLocales={availableLocales}
+  publishedTime={publishedTime}
+  modifiedTime={modifiedTime}
+  authorName="Shoa Lin"
 >
   <article>
     <header class="food-entry__header">
@@ -42,9 +47,9 @@ const availableLocales = (await getCollection("food", ({ data }) => (
       {location && <p class="food-entry__location">{location}</p>}
       <dl class="article-meta">
         {entry.data.visitedAt && (
-          <div><dt>{dictionary.food.visited}</dt><dd>{dateFormatter.format(entry.data.visitedAt)}</dd></div>
+          <div><dt>{dictionary.food.visited}</dt><dd><time datetime={entry.data.visitedAt.toISOString()}>{dateFormatter.format(entry.data.visitedAt)}</time></dd></div>
         )}
-        <div><dt>{dictionary.food.published}</dt><dd>{dateFormatter.format(entry.data.publishedAt)}</dd></div>
+        <div><dt>{dictionary.food.published}</dt><dd><time datetime={publishedTime}>{dateFormatter.format(entry.data.publishedAt)}</time></dd></div>
         {entry.data.address && mapQuery && (
           <div>
             <dt>{dictionary.food.address}</dt>

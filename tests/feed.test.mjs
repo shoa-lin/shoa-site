@@ -56,13 +56,13 @@ test("every page footer links to the subscribe page and comic pages announce the
   for (const locale of locales) {
     for (const page of ["", "/about", "/blog", "/subscribe"]) {
       const html = read(`dist${prefix(locale)}${page}/index.html`);
-      assert.match(html, new RegExp(`<a class="site-footer__rss" href="${prefix(locale)}/subscribe"`), `${locale}${page} footer RSS link`);
+      assert.match(html, new RegExp(`<a class="site-footer__rss" href="${prefix(locale)}/subscribe/"`), `${locale}${page} footer RSS link`);
       assert.match(html, new RegExp(`<link rel="alternate" type="application/rss\\+xml"[^>]*href="${prefix(locale)}/rss\\.xml"`), `${locale}${page} autodiscovery`);
     }
   }
   const comic = read("dist/comics/gpt-6-astra/index.html");
   assert.match(comic, /<link rel="alternate" type="application\/rss\+xml"[^>]*href="\/rss\.xml"/, "comic page autodiscovery");
-  assert.match(comic, /<footer class="foot"[^>]*>[\s\S]*<a class="rss" href="\/subscribe"[\s\S]*<\/footer>/, "comic footer RSS link");
+  assert.match(comic, /<footer class="foot"[^>]*>[\s\S]*<a class="rss" href="\/subscribe\/"[\s\S]*<\/footer>/, "comic footer RSS link");
 });
 
 test("the subscribe page shows this locale's feed address and every other language's feed", () => {

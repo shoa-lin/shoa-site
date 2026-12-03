@@ -42,7 +42,7 @@ test('every built homepage links to its own comics list in desktop, mobile, and 
     const main = html.match(/<main[\s\S]*?<\/main>/)?.[0];
     for (const [name, section] of Object.entries({ desktop, mobile, main })) {
       assert.ok(section, `${locale} ${name} exists`);
-      assert.match(section, new RegExp(`href="${prefix(locale)}/comics"`), `${locale} ${name} links to the comics list`);
+      assert.match(section, new RegExp(`href="${prefix(locale)}/comics/"`), `${locale} ${name} links to the comics list`);
     }
   }
 });
@@ -52,9 +52,9 @@ test('comic list pages exist in every locale and link only to built editions', (
   for (const locale of locales) {
     const html = read(`dist${prefix(locale)}/comics/index.html`);
     assert.match(html, new RegExp(`<html[^>]+lang="${htmlLang[locale]}"`));
-    const links = [...html.matchAll(/<a[^>]+href="((?:\/[a-z]{2})?\/comics\/[a-z0-9-]+)"/g)].map((match) => match[1]);
+    const links = [...html.matchAll(/<a[^>]+href="((?:\/[a-z]{2})?\/comics\/[a-z0-9-]+\/)"/g)].map((match) => match[1]);
     assert.ok(links.length > 0, `${locale} list links to comics`);
-    for (const link of links) assert.ok(existsSync(new URL(`dist${link}/index.html`, root)), `${locale} list link ${link}`);
+    for (const link of links) assert.ok(existsSync(new URL(`dist${link}index.html`, root)), `${locale} list link ${link}`);
   }
 });
 
@@ -71,7 +71,7 @@ test('comic editions wrap the author HTML in the isolated site header and footer
     assert.equal((html.match(/<template shadowrootmode="open">/g) ?? []).length, 2, `${label} declarative shadow roots`);
     // Cloudflare's email obfuscation cannot be decoded inside a shadow root, so the link opts out of it.
     assert.match(html, /<footer class="foot"[^>]*>[\s\S]*<!--email_off--><a href="mailto:shoa_lin@outlook\.com">Email<\/a><!--\/email_off-->[\s\S]*<\/footer>/, `${label} footer contact`);
-    assert.match(html, new RegExp(`class="back" href="${prefix(locale)}/comics"`), `${label} back to the list`);
+    assert.match(html, new RegExp(`class="back" href="${prefix(locale)}/comics/"`), `${label} back to the list`);
     const google = [...html.matchAll(/(?:https?:)?\/\/fonts\.(?:googleapis|gstatic)\.com[^"'\s)<>]*/g)].map((match) => match[0]);
     assert.deepEqual(google.filter((url) => !isIconFontUrl(url)), [], `${label} loads no Google Fonts except icon fonts`);
     assert.doesNotMatch(html, /comic-langs|data-comic-header|aria-label="Email">Contact/, `${label} has no old shell leftovers`);

@@ -87,7 +87,7 @@ for (const locale of editionsOf(fixture)) {
     await footer.scrollIntoViewIfNeeded();
     await expect(footer).toBeVisible();
     await expect(footer.getByRole('link', { name: 'Email' })).toHaveAttribute('href', 'mailto:shoa_lin@outlook.com');
-    await expect(footer.getByRole('link', { name: copy.back })).toHaveAttribute('href', `${prefix(locale)}/comics`);
+    await expect(footer.getByRole('link', { name: copy.back })).toHaveAttribute('href', `${prefix(locale)}/comics/`);
     expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(1);
 
     await page.evaluate(() => window.scrollTo(0, 0));

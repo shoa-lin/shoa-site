@@ -1,7 +1,7 @@
 {
   "meta": {
-    "siteTitle": "Shoa Lin",
-    "siteDescription": "Shoa Lin's personal site. Knowledge-graph researcher · Enterprise architect · Building AI agent systems, focused on multi-agent organization & collaboration."
+    "siteTitle": "Shoa Lin — Knowledge-Graph Researcher & AI Agent Systems",
+    "siteDescription": "Shoa Lin's personal site. Knowledge-graph researcher and former enterprise architect, now building AI agent systems focused on multi-agent organization and collaboration."
   },
   "nav": { "home": "Home", "about": "About", "blog": "Writing", "aiMap": "AI Map", "comics": "Comics", "food": "Food", "favorites": "Favorites", "contact": "Contact" },
   "theme": { "label": "Theme", "toggle": "Switch between light and dark themes", "light": "Light", "dark": "Dark", "system": "System" },
@@ -25,6 +25,7 @@
     "backgroundBody": "I began in knowledge-graph research, studying how knowledge can be represented and reasoned over in structured form. I later moved into enterprise architecture, working on the boundaries and coordination between business, data, and systems in the digital transformation of large enterprises. Both experiences shape how I approach agents: establish structure and boundaries first, then address capability and scale.",
     "interestsTitle": "Current interests",
     "interestsBody": "AI agent systems, in particular the organization and collaboration of multiple agents: how they divide work, share context, and resolve conflicts, and how the system as a whole can be governed and audited.",
+    "relatedTitle": "Related writing",
     "principlesTitle": "Working principles",
     "principleEvidenceTitle": "Grounded in facts",
     "principleEvidenceBody": "Judgments rest on real data, logs, and run results, not impressions.",

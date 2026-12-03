@@ -1,7 +1,7 @@
 {
   "meta": {
-    "siteTitle": "Shoa Lin",
-    "siteDescription": "Persönliche Website von Shoa Lin. Wissensgraph-Forscher · Unternehmensarchitekt · KI-Agentensysteme mit Schwerpunkt auf Organisation und Zusammenarbeit von Multi-Agenten-Systemen."
+    "siteTitle": "Shoa Lin — Wissensgraph-Forscher & KI-Agentensysteme",
+    "siteDescription": "Persönliche Website von Shoa Lin. Forscher im Bereich Wissensgraphen und ehemaliger Unternehmensarchitekt, heute fokussiert auf KI-Agentensysteme und die Organisation mehrerer Agenten."
   },
   "nav": { "home": "Startseite", "about": "Über mich", "blog": "Artikel", "aiMap": "KI-Karte", "comics": "Comics", "food": "Essen", "favorites": "Favoriten", "contact": "Kontakt" },
   "theme": { "label": "Darstellung", "toggle": "Zwischen hellem und dunklem Design wechseln", "light": "Hell", "dark": "Dunkel", "system": "System" },
@@ -25,6 +25,7 @@
     "backgroundBody": "Meine Laufbahn begann in der Forschung zu Wissensgraphen, mit der Frage, wie sich Wissen strukturiert darstellen und für Schlussfolgerungen nutzen lässt. Später wechselte ich in die Unternehmensarchitektur und befasste mich im Rahmen der digitalen Transformation großer Unternehmen mit den Grenzen und dem Zusammenspiel von Geschäftsprozessen, Daten und Systemen. Beide Erfahrungen prägen meinen Blick auf Agenten: zuerst Struktur und Grenzen klären, dann über Fähigkeiten und Skalierung sprechen.",
     "interestsTitle": "Aktuelle Interessen",
     "interestsBody": "KI-Agentensysteme, insbesondere die Organisation und Zusammenarbeit mehrerer Agenten: wie sie Aufgaben aufteilen, Kontext teilen und Konflikte auflösen – und wie sich das Gesamtsystem steuern und prüfen lässt.",
+    "relatedTitle": "Verwandte Texte",
     "principlesTitle": "Arbeitsprinzipien",
     "principleEvidenceTitle": "Faktenbasiert",
     "principleEvidenceBody": "Urteile stützen sich auf reale Daten, Logs und Laufergebnisse, nicht auf Eindrücke.",
