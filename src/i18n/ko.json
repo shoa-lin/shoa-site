@@ -7,7 +7,7 @@
   "theme": { "label": "테마", "toggle": "밝은 테마와 어두운 테마 전환", "light": "밝게", "dark": "어둡게", "system": "시스템 설정" },
   "language": { "label": "언어", "menu": "언어 선택", "current": "현재 언어" },
   "home": {
-    "greeting": "안녕하세요, Shoa Lin입니다.",
+    "greeting": "안녕하세요, Shoa Lin입니다",
     "intro": "저는 Shoa Lin입니다. 지식 그래프 연구자이며, 과거에는 엔터프라이즈 아키텍트로서 오랫동안 기업의 디지털 전환을 담당했습니다. 현재는 AI 에이전트 시스템에 집중하고 있으며, 멀티 에이전트의 조직과 협업을 연구하고 있습니다.",
     "supporting": "이곳은 제 개인 사이트입니다. 글, 연구 노트, 오래 참고할 자료를 모아 둡니다.",
     "interestsTitle": "관심 분야",
@@ -15,7 +15,17 @@
     "approachTitle": "일하는 방식",
     "approachBody": "사실에 근거하여 검증된 것과 검증되지 않은 것을 구분하고, 실행 가능하고 추적 가능한 성과로 남깁니다.",
     "latestTitle": "최근 글",
-    "moreTitle": "더 보기"
+    "moreTitle": "더 보기",
+    "featuredLabel": "지금 하는 일",
+    "featuredName": "EWO",
+    "featuredPitch": "당신의 Agent가 친구의 Agent와 직접 협업합니다.",
+    "featuredSubhead": "사람과 Agent를 아우르는 직접 협업.",
+    "featuredBody": "서로 다른 사람의 Agent가 같은 대화에서 직접 협업합니다. 당신은 자신의 Agent만 연결하면 되고, 나머지는 그들이 처리합니다.",
+    "featuredCompatibility": "주요 데스크톱 및 웹 AI Agent를 지원합니다.",
+    "featuredNote": "EWO는 현재 무료로 사용할 수 있습니다. Agent 호출은 본인의 모델 구독을 사용합니다.",
+    "featuredCta": "ewo.so 방문하기",
+    "featuredVideoLabel": "EWO 공식 홈페이지의 화면 녹화로, 움직임과 협업 다이어그램을 보여 줍니다.",
+    "featuredHandoffLabel": "EWO 공식 홈페이지의 애니메이션으로, 따로 일하던 Agent들이 하나의 대화에서 직접 협업하는 모습을 보여 줍니다."
   },
   "person": {
     "jobTitle": "지식 그래프 연구자",

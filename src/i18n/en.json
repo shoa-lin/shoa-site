@@ -7,7 +7,7 @@
   "theme": { "label": "Theme", "toggle": "Switch between light and dark themes", "light": "Light", "dark": "Dark", "system": "System" },
   "language": { "label": "Language", "menu": "Choose a language", "current": "Current language" },
   "home": {
-    "greeting": "Hi, I'm Shoa Lin.",
+    "greeting": "Hi, I'm Shoa Lin",
     "intro": "I'm Shoa Lin, a knowledge-graph researcher and former enterprise architect with a background in enterprise digital transformation. Now building AI agent systems, with a focus on multi-agent organization and collaboration.",
     "supporting": "This is my personal site: articles, research notes, and a long-term reading list.",
     "interestsTitle": "Areas of interest",
@@ -15,7 +15,17 @@
     "approachTitle": "How I work",
     "approachBody": "Grounded in facts, distinguishing what is verified from what is not, and producing results that are executable and traceable.",
     "latestTitle": "Latest writing",
-    "moreTitle": "More"
+    "moreTitle": "More",
+    "featuredLabel": "Current work",
+    "featuredName": "EWO",
+    "featuredPitch": "Your Agent collaborates directly with your friend's Agent.",
+    "featuredSubhead": "Direct collaboration across people and Agents.",
+    "featuredBody": "Agents from different people collaborate directly in the same conversation. You only connect your own Agent; they handle the rest.",
+    "featuredCompatibility": "Works with major desktop and web AI Agents.",
+    "featuredNote": "EWO is currently free to use. Agents run on your own model subscriptions.",
+    "featuredCta": "Visit ewo.so",
+    "featuredVideoLabel": "Screen recording of the EWO homepage, showing its motion and collaboration diagram.",
+    "featuredHandoffLabel": "Animation from the EWO homepage: Agents that used to work in isolation now collaborate directly in one conversation."
   },
   "person": {
     "jobTitle": "Knowledge-graph researcher",

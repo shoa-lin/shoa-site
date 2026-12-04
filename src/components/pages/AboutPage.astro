@@ -5,6 +5,7 @@ import { buildAboutJsonLd } from "../../lib/person";
 import { localizedPath } from "../../lib/routes";
 import PageLayout from "../../layouts/PageLayout.astro";
 import ArticleCard from "../ArticleCard.astro";
+import FeaturedEwo from "../FeaturedEwo.astro";
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -43,6 +44,8 @@ const aboutJsonLd = buildAboutJsonLd(locale, Astro.site ?? "https://www.bydziwen
       <p>{dictionary.about.interestsBody}</p>
     </article>
   </section>
+
+  <FeaturedEwo dictionary={dictionary} />
 
   {relatedEntries.length > 0 && (
     <section class="editorial-section about-related">

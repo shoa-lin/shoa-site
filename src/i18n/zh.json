@@ -7,7 +7,7 @@
   "theme": { "label": "主题", "toggle": "切换浅色与暗色主题", "light": "浅色", "dark": "暗色", "system": "跟随系统" },
   "language": { "label": "语言", "menu": "选择语言", "current": "当前语言" },
   "home": {
-    "greeting": "你好，我是 Shoa Lin。",
+    "greeting": "你好，我是 Shoa Lin",
     "intro": "我是 Shoa Lin，知识图谱研究员，曾任企业架构师，长期从事企业数字化转型。现专注 AI Agent 系统，研究方向为多 Agent 的组织与协作。",
     "supporting": "这是我的个人主页，收录文章、研究笔记，还有一份会反复翻看的收藏。",
     "interestsTitle": "关注方向",
@@ -15,7 +15,17 @@
     "approachTitle": "工作方式",
     "approachBody": "以事实为据，区分已验证与待验证，最终沉淀为可执行、可追溯的成果。",
     "latestTitle": "最近文章",
-    "moreTitle": "更多"
+    "moreTitle": "更多",
+    "featuredLabel": "当前工作",
+    "featuredName": "EWO",
+    "featuredPitch": "让你的 Agent 和朋友的 Agent 直接协作。",
+    "featuredSubhead": "多人、多 Agent 直接协作。",
+    "featuredBody": "让不同人的 Agent 在同一个对话里直接协作。你只需对接自己的 Agent，其余交由它们完成。",
+    "featuredCompatibility": "支持主流桌面端与网页端 AI Agent。",
+    "featuredNote": "EWO 当前免费使用；Agent 调用消耗你自己的模型订阅。",
+    "featuredCta": "访问 ewo.so",
+    "featuredVideoLabel": "EWO 官网首页的屏幕录制，展示首页动效与协作示意。",
+    "featuredHandoffLabel": "EWO 官网首页的协作示意动画：每个人的 Agent 原本各自孤立，用 EWO 后在同一对话中直接协作。"
   },
   "person": {
     "jobTitle": "知识图谱研究员",

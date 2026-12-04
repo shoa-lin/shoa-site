@@ -7,7 +7,7 @@
   "theme": { "label": "Giao diện", "toggle": "Chuyển đổi giữa giao diện sáng và tối", "light": "Sáng", "dark": "Tối", "system": "Hệ thống" },
   "language": { "label": "Ngôn ngữ", "menu": "Chọn ngôn ngữ", "current": "Ngôn ngữ hiện tại" },
   "home": {
-    "greeting": "Xin chào, tôi là Shoa Lin.",
+    "greeting": "Xin chào, tôi là Shoa Lin",
     "intro": "Tôi là Shoa Lin, nhà nghiên cứu đồ thị tri thức và từng là kiến trúc sư doanh nghiệp, có nhiều năm kinh nghiệm trong lĩnh vực chuyển đổi số doanh nghiệp. Hiện tôi tập trung vào hệ thống AI agent, với hướng nghiên cứu chính là tổ chức và cộng tác đa agent.",
     "supporting": "Đây là trang cá nhân của tôi, tập hợp các bài viết, ghi chú nghiên cứu và danh sách đọc dài hạn.",
     "interestsTitle": "Lĩnh vực quan tâm",
@@ -15,7 +15,17 @@
     "approachTitle": "Cách tôi làm việc",
     "approachBody": "Dựa trên sự thật, phân biệt điều đã kiểm chứng với điều cần kiểm chứng, và đúc kết thành kết quả có thể thực thi, truy vết.",
     "latestTitle": "Bài viết mới nhất",
-    "moreTitle": "Thêm"
+    "moreTitle": "Thêm",
+    "featuredLabel": "Việc đang làm",
+    "featuredName": "EWO",
+    "featuredPitch": "Agent của bạn cộng tác trực tiếp với Agent của bạn bè.",
+    "featuredSubhead": "Cộng tác trực tiếp giữa nhiều người và nhiều Agent.",
+    "featuredBody": "Agent của những người khác nhau cộng tác trực tiếp trong cùng một cuộc trò chuyện. Bạn chỉ cần kết nối Agent của mình; phần còn lại do chúng hoàn thành.",
+    "featuredCompatibility": "Hoạt động với các AI Agent phổ biến trên máy tính và trên web.",
+    "featuredNote": "EWO hiện miễn phí sử dụng. Việc gọi Agent sẽ dùng gói đăng ký mô hình của chính bạn.",
+    "featuredCta": "Truy cập ewo.so",
+    "featuredVideoLabel": "Bản ghi màn hình trang chủ EWO, cho thấy chuyển động và sơ đồ cộng tác.",
+    "featuredHandoffLabel": "Hoạt ảnh từ trang chủ EWO: các Agent vốn làm việc tách biệt nay cộng tác trực tiếp trong cùng một cuộc trò chuyện."
   },
   "person": {
     "jobTitle": "Nhà nghiên cứu đồ thị tri thức",

@@ -7,7 +7,7 @@
   "theme": { "label": "Thème", "toggle": "Basculer entre les thèmes clair et sombre", "light": "Clair", "dark": "Sombre", "system": "Système" },
   "language": { "label": "Langue", "menu": "Choisir une langue", "current": "Langue actuelle" },
   "home": {
-    "greeting": "Bonjour, je suis Shoa Lin.",
+    "greeting": "Bonjour, je suis Shoa Lin",
     "intro": "Je suis Shoa Lin, chercheur en graphes de connaissances et ancien architecte d'entreprise. J'ai longtemps accompagné la transformation numérique des entreprises. Je me consacre aujourd'hui aux systèmes d'agents IA, et mes recherches portent sur l'organisation et la collaboration multi-agents.",
     "supporting": "Voici mon site personnel : articles, notes de recherche et une sélection de ressources à relire.",
     "interestsTitle": "Sujets de recherche",
@@ -15,7 +15,17 @@
     "approachTitle": "Méthode de travail",
     "approachBody": "S'appuyer sur les faits, distinguer le vérifié de ce qui reste à vérifier, et aboutir à des résultats exécutables et traçables.",
     "latestTitle": "Derniers articles",
-    "moreTitle": "Et aussi"
+    "moreTitle": "Et aussi",
+    "featuredLabel": "En cours",
+    "featuredName": "EWO",
+    "featuredPitch": "Votre Agent collabore directement avec l'Agent de votre ami.",
+    "featuredSubhead": "Collaboration directe entre les personnes et les Agents.",
+    "featuredBody": "Les Agents de différentes personnes collaborent directement dans une même conversation. Vous n'avez qu'à connecter le vôtre ; ils s'occupent du reste.",
+    "featuredCompatibility": "Compatible avec les principaux Agents d'IA pour ordinateur et pour le Web.",
+    "featuredNote": "EWO est actuellement gratuit. Les Agents s'appuient sur vos propres abonnements aux modèles.",
+    "featuredCta": "Aller sur ewo.so",
+    "featuredVideoLabel": "Enregistrement d'écran de la page d'accueil d'EWO, montrant le mouvement et le schéma de collaboration.",
+    "featuredHandoffLabel": "Animation de la page d'accueil d'EWO : des Agents autrefois isolés collaborent désormais directement dans une même conversation."
   },
   "person": {
     "jobTitle": "Chercheur en graphes de connaissances",
