@@ -11,16 +11,16 @@ test("home featured EWO section uses a local recording and links out", async ({ 
   const videos = section.locator("video.featured-ewo__video");
   await expect(videos).toHaveCount(2);
 
+  const video = section.locator(".featured-ewo__media--homepage video");
+  await expect(video).toHaveAttribute("poster", "/assets/ewo/homepage-poster.webp");
+  await expect(video.locator("source")).toHaveAttribute("src", "/assets/ewo/homepage-motion.mp4");
+  // The homepage recording comes first; the constellation clip follows.
+  await expect(videos.first()).toHaveAttribute("poster", "/assets/ewo/homepage-poster.webp");
+
   const constellation = section.locator("video.featured-ewo__video--constellation");
   await expect(constellation).toHaveCount(1);
   await expect(constellation).toHaveAttribute("poster", "/assets/ewo/constellation-poster.webp");
   await expect(constellation.locator("source")).toHaveAttribute("src", "/assets/ewo/constellation-loop.mp4");
-  // The constellation clip is the first and main media of the block.
-  await expect(videos.first()).toHaveClass(/featured-ewo__video--constellation/);
-
-  const video = section.locator(".featured-ewo__media--homepage video");
-  await expect(video).toHaveAttribute("poster", "/assets/ewo/homepage-poster.webp");
-  await expect(video.locator("source")).toHaveAttribute("src", "/assets/ewo/homepage-motion.mp4");
 
   for (const element of [constellation, video]) {
     await expect(element).toHaveAttribute("muted", "");

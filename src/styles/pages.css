@@ -274,7 +274,7 @@
   border-color: transparent;
 }
 
-.featured-ewo__media--homepage {
+.featured-ewo__media + .featured-ewo__media {
   margin-top: 1.25rem;
 }
 

@@ -7,13 +7,14 @@ interface Props {
 }
 
 // Local screen recordings of https://ewo.so/, not official downloadable product videos.
-// 1) constellation: the scroll-triggered "handoff" diagram (isolated Agents -> direct collaboration).
-// 2) homepage: hero water + chat card. Do not iframe ewo.so.
+// 1) homepage: hero water + chat card.
+// 2) constellation: the scroll-triggered "handoff" diagram (isolated Agents -> direct collaboration).
+// Do not iframe ewo.so.
 const { dictionary, media = false } = Astro.props;
-const constellationPoster = "/assets/ewo/constellation-poster.webp";
-const constellationSrc = "/assets/ewo/constellation-loop.mp4";
 const poster = "/assets/ewo/homepage-poster.webp";
 const videoSrc = "/assets/ewo/homepage-motion.mp4";
+const constellationPoster = "/assets/ewo/constellation-poster.webp";
+const constellationSrc = "/assets/ewo/constellation-loop.mp4";
 ---
 
 <section class:list={["editorial-section", "featured-ewo", !media && "featured-ewo--compact"]} aria-labelledby="featured-ewo-title">
@@ -34,23 +35,6 @@ const videoSrc = "/assets/ewo/homepage-motion.mp4";
     </p>
   </div>
   {media && (
-    <figure class="featured-ewo__media featured-ewo__media--constellation">
-      <video
-        class="featured-ewo__video featured-ewo__video--constellation"
-        muted
-        loop
-        playsinline
-        preload="none"
-        poster={constellationPoster}
-        width="1200"
-        height="810"
-        aria-label={dictionary.home.featuredHandoffLabel}
-      >
-        <source src={constellationSrc} type="video/mp4" />
-      </video>
-    </figure>
-  )}
-  {media && (
     <figure class="featured-ewo__media featured-ewo__media--homepage">
       <video
         class="featured-ewo__video"
@@ -64,6 +48,23 @@ const videoSrc = "/assets/ewo/homepage-motion.mp4";
         aria-label={dictionary.home.featuredVideoLabel}
       >
         <source src={videoSrc} type="video/mp4" />
+      </video>
+    </figure>
+  )}
+  {media && (
+    <figure class="featured-ewo__media featured-ewo__media--constellation">
+      <video
+        class="featured-ewo__video featured-ewo__video--constellation"
+        muted
+        loop
+        playsinline
+        preload="none"
+        poster={constellationPoster}
+        width="1200"
+        height="810"
+        aria-label={dictionary.home.featuredHandoffLabel}
+      >
+        <source src={constellationSrc} type="video/mp4" />
       </video>
     </figure>
   )}

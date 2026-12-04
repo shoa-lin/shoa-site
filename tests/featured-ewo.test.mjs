@@ -20,9 +20,11 @@ test("homepage and about present EWO with a local recording and an outbound link
   assert.match(component, /rel="noopener noreferrer"/);
   assert.match(component, /\/assets\/ewo\/constellation-loop\.mp4/);
   assert.match(component, /\/assets\/ewo\/constellation-poster\.webp/);
+  const markup = component.split("---").pop() ?? "";
   assert.ok(
-    component.indexOf("constellation-loop.mp4") < component.indexOf("homepage-motion.mp4"),
-    "constellation clip comes first",
+    markup.indexOf("featured-ewo__media--homepage") < markup.indexOf("featured-ewo__media--constellation")
+      && markup.indexOf("featured-ewo__media--homepage") >= 0,
+    "homepage clip comes first in the rendered markup",
   );
   assert.match(component, /featuredHandoffLabel/);
   assert.match(component, /\/assets\/ewo\/homepage-motion\.mp4/);
