@@ -1,6 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from "astro:content";
 import { getDictionary, localeMeta, type Locale } from "../../lib/i18n";
+import { personAuthorJsonLd } from "../../lib/person";
 import { canonicalUrl, localizedPath } from "../../lib/routes";
 import ArticleLayout from "../../layouts/ArticleLayout.astro";
 import ArticleLikes from "../ArticleLikes.astro";
@@ -30,11 +31,7 @@ const jsonLd = {
   datePublished: publishedTime,
   dateModified: modifiedTime,
   inLanguage: localeMeta[locale].htmlLang,
-  author: {
-    "@type": "Person",
-    name: entry.data.sourceAuthor,
-    ...(isOriginal ? { url: canonicalUrl(locale, "/") } : {}),
-  },
+  author: personAuthorJsonLd(entry.data.sourceAuthor),
   url: canonical,
   image: new URL("/assets/avatar/profile.jpg", Astro.site).href,
   mainEntityOfPage: { "@type": "WebPage", "@id": canonical },

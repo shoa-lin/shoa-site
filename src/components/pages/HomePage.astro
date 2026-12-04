@@ -5,24 +5,16 @@ import portrait from "../../assets/avatar/profile.jpg";
 import ArticleCard from "../ArticleCard.astro";
 import { profile } from "../../data/profile";
 import { getDictionary, localeMeta, type Locale } from "../../lib/i18n";
-import { canonicalUrl, localizedPath } from "../../lib/routes";
+import { buildHomeJsonLd } from "../../lib/person";
+import { localizedPath } from "../../lib/routes";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const dictionary = getDictionary(locale);
-// Person markup for the site's own entity page, per https://schema.org/Person and Google's
-// guidance for identifying a page's author/owner; sameAs links the public profiles that
-// confirm it's the same Shoa Lin.
-const personJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: profile.name,
-  url: canonicalUrl(locale, "/"),
-  image: new URL(profile.avatar, Astro.site).href,
-  description: dictionary.home.intro,
-  sameAs: [profile.github, profile.x],
-};
+// Person + WebSite markup for the site's entity page. The Person @id is shared
+// with /about and original articles so crawlers can treat them as one Shoa Lin.
+const personJsonLd = buildHomeJsonLd(locale, Astro.site ?? "https://www.bydziwen.top");
 const dateFormatter = new Intl.DateTimeFormat(localeMeta[locale].htmlLang, { dateStyle: "medium" });
 const latestPublications = (await getCollection("blog", ({ data }) => (
   data.locale === locale

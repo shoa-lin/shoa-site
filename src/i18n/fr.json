@@ -8,8 +8,8 @@
   "language": { "label": "Langue", "menu": "Choisir une langue", "current": "Langue actuelle" },
   "home": {
     "greeting": "Bonjour, je suis Shoa Lin.",
-    "intro": "Chercheur en graphes de connaissances et ancien architecte d'entreprise, j'ai longtemps accompagné la transformation numérique des entreprises. Je me consacre aujourd'hui aux systèmes d'agents IA, et mes recherches portent sur l'organisation et la collaboration multi-agents.",
-    "supporting": "Ce site rassemble mes articles, mes notes de recherche et une sélection de ressources à relire.",
+    "intro": "Je suis Shoa Lin, chercheur en graphes de connaissances et ancien architecte d'entreprise. J'ai longtemps accompagné la transformation numérique des entreprises. Je me consacre aujourd'hui aux systèmes d'agents IA, et mes recherches portent sur l'organisation et la collaboration multi-agents.",
+    "supporting": "Voici mon site personnel : articles, notes de recherche et une sélection de ressources à relire.",
     "interestsTitle": "Sujets de recherche",
     "interestsBody": "Organisation et collaboration multi-agents : répartir le travail, partager le contexte, arbitrer les conflits et bâtir des systèmes gouvernables et auditables.",
     "approachTitle": "Méthode de travail",
@@ -17,9 +17,16 @@
     "latestTitle": "Derniers articles",
     "moreTitle": "Et aussi"
   },
+  "person": {
+    "jobTitle": "Chercheur en graphes de connaissances",
+    "disambiguatingDescription": "Site personnel de Shoa Lin, chercheur en graphes de connaissances et systèmes d'agents IA (bydziwen.top).",
+    "knowsAboutGraph": "Graphes de connaissances",
+    "knowsAboutAgents": "Systèmes d'agents IA",
+    "knowsAboutCollaboration": "Organisation et collaboration multi-agents"
+  },
   "about": {
     "title": "À propos",
-    "paragraphOne": "Chercheur en graphes de connaissances et ancien architecte d'entreprise, j'ai longtemps accompagné la transformation numérique des entreprises. Je me consacre aujourd'hui aux systèmes d'agents IA, et mes recherches portent sur l'organisation et la collaboration multi-agents.",
+    "paragraphOne": "Je suis Shoa Lin, chercheur en graphes de connaissances et ancien architecte d'entreprise. J'ai longtemps accompagné la transformation numérique des entreprises. Je me consacre aujourd'hui aux systèmes d'agents IA, et mes recherches portent sur l'organisation et la collaboration multi-agents.",
     "paragraphTwo": "Les capacités du modèle ne sont qu'un point de départ. La fiabilité d'un système d'agents dépend de la manière dont il appelle ses outils, gère le contexte et traite les échecs, ainsi que de la possibilité de retracer et de vérifier ce qu'il produit.",
     "backgroundTitle": "Parcours",
     "backgroundBody": "J'ai d'abord mené des recherches sur les graphes de connaissances, en m'intéressant à la représentation structurée des connaissances et au raisonnement qu'elle permet. Je me suis ensuite tourné vers l'architecture d'entreprise, où j'ai traité, dans le cadre de la transformation numérique de grandes entreprises, les frontières et la coordination entre métiers, données et systèmes. Ces deux expériences ont façonné ma manière d'aborder les agents : clarifier d'abord la structure et les frontières, puis parler de capacités et d'échelle.",
