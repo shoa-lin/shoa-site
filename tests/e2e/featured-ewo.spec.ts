@@ -88,7 +88,7 @@ const homePaths = {
   vi: "/vi/",
 } as const;
 
-for (const width of [320, 390, 768, 1280] as const) {
+for (const width of [320, 390, 768, 1024, 1280, 1440] as const) {
   test(`${width}px home greeting stays on one line in every locale`, async ({ page }) => {
     await page.setViewportSize({ width, height: width <= 390 ? 844 : 900 });
     for (const [locale, path] of Object.entries(homePaths)) {
