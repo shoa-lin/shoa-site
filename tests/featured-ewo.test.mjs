@@ -18,6 +18,13 @@ test("homepage and about present EWO with a local recording and an outbound link
 
   assert.match(component, /https:\/\/ewo\.so\//);
   assert.match(component, /rel="noopener noreferrer"/);
+  assert.match(component, /\/assets\/ewo\/constellation-loop\.mp4/);
+  assert.match(component, /\/assets\/ewo\/constellation-poster\.webp/);
+  assert.ok(
+    component.indexOf("constellation-loop.mp4") < component.indexOf("homepage-motion.mp4"),
+    "constellation clip comes first",
+  );
+  assert.match(component, /featuredHandoffLabel/);
   assert.match(component, /\/assets\/ewo\/homepage-motion\.mp4/);
   assert.match(component, /\/assets\/ewo\/homepage-poster\.webp/);
   assert.match(component, /\bmuted\b/);
@@ -31,7 +38,26 @@ test("homepage and about present EWO with a local recording and an outbound link
   assert.match(css, /prefers-reduced-motion:\s*reduce/);
 });
 
+test("every locale describes the constellation clip and has no trailing greeting punctuation", async () => {
+  for (const locale of ["zh", "en", "de", "fr", "ja", "ko", "th", "vi"]) {
+    const dictionary = JSON.parse(read(`src/i18n/${locale}.json`));
+    assert.ok(dictionary.home.featuredHandoffLabel?.length > 20, `${locale} handoff label`);
+    assert.doesNotMatch(dictionary.home.greeting, /[。．.!！?？、，,]$/u, `${locale} greeting punctuation`);
+    assert.match(dictionary.home.greeting, /Shoa Lin/);
+  }
+});
+
 test("featured EWO media files are present and web-sized", () => {
+  const constellationPath = fileUrl("public/assets/ewo/constellation-loop.mp4");
+  const constellationPoster = fileUrl("public/assets/ewo/constellation-poster.webp");
+  assert.equal(existsSync(constellationPath), true, "constellation video exists");
+  assert.equal(existsSync(constellationPoster), true, "constellation poster exists");
+  const constellationBytes = statSync(constellationPath).size;
+  assert.ok(constellationBytes > 200_000, `constellation video unexpectedly small: ${constellationBytes}`);
+  assert.ok(constellationBytes < 4_000_000, `constellation video too large: ${constellationBytes}`);
+  const constellationPosterBytes = statSync(constellationPoster).size;
+  assert.ok(constellationPosterBytes > 8_000 && constellationPosterBytes < 200_000, `constellation poster size: ${constellationPosterBytes}`);
+
   const videoPath = fileUrl("public/assets/ewo/homepage-motion.mp4");
   const posterPath = fileUrl("public/assets/ewo/homepage-poster.webp");
 

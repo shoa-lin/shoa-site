@@ -7,7 +7,7 @@
   "theme": { "label": "テーマ", "toggle": "ライトとダークを切り替える", "light": "ライト", "dark": "ダーク", "system": "システム設定" },
   "language": { "label": "言語", "menu": "言語を選択", "current": "現在の言語" },
   "home": {
-    "greeting": "こんにちは、Shoa Linです。",
+    "greeting": "こんにちは、Shoa Linです",
     "intro": "私は Shoa Lin です。知識グラフの研究者で、これまでエンタープライズアーキテクトとして長年にわたり企業のデジタルトランスフォーメーションに携わってきました。現在はAIエージェントシステムに注力し、マルチエージェントの組織と協調を研究テーマとしています。",
     "supporting": "これは私の個人サイトです。記事、リサーチノート、長く参照したい資料をまとめています。",
     "interestsTitle": "関心領域",
@@ -24,7 +24,8 @@
     "featuredCompatibility": "主要なデスクトップおよびウェブの AI Agent に対応しています。",
     "featuredNote": "EWO は現在無料で利用できます。Agent の呼び出しは、あなた自身のモデル購読を消費します。",
     "featuredCta": "ewo.so を見る",
-    "featuredVideoLabel": "EWO 公式サイトのトップページを画面録画したもの。動きと協働の図を映しています。"
+    "featuredVideoLabel": "EWO 公式サイトのトップページを画面録画したもの。動きと協働の図を映しています。",
+    "featuredHandoffLabel": "EWO 公式サイトのトップページにあるアニメーション。これまで孤立していた Agent が、同じ会話の中で直接協働する様子を表しています。"
   },
   "person": {
     "jobTitle": "知識グラフ研究者",

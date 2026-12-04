@@ -7,7 +7,7 @@
   "theme": { "label": "Darstellung", "toggle": "Zwischen hellem und dunklem Design wechseln", "light": "Hell", "dark": "Dunkel", "system": "System" },
   "language": { "label": "Sprache", "menu": "Sprache auswählen", "current": "Aktuelle Sprache" },
   "home": {
-    "greeting": "Hallo, ich bin Shoa Lin.",
+    "greeting": "Hallo, ich bin Shoa Lin",
     "intro": "Ich bin Shoa Lin, Forscher im Bereich Wissensgraphen und ehemaliger Unternehmensarchitekt mit langjähriger Erfahrung in der digitalen Transformation von Unternehmen. Heute konzentriere ich mich auf KI-Agentensysteme; mein Forschungsschwerpunkt liegt auf der Organisation und Zusammenarbeit mehrerer Agenten.",
     "supporting": "Das ist meine persönliche Website: Artikel, Forschungsnotizen und eine langfristige Leseliste.",
     "interestsTitle": "Interessengebiete",
@@ -24,7 +24,8 @@
     "featuredCompatibility": "Funktioniert mit gängigen Desktop- und Web-KI-Agents.",
     "featuredNote": "EWO ist derzeit kostenlos nutzbar. Agents laufen über Ihre eigenen Modellabonnements.",
     "featuredCta": "ewo.so besuchen",
-    "featuredVideoLabel": "Bildschirmaufnahme der EWO-Startseite mit Bewegung und Kooperationsdiagramm."
+    "featuredVideoLabel": "Bildschirmaufnahme der EWO-Startseite mit Bewegung und Kooperationsdiagramm.",
+    "featuredHandoffLabel": "Animation von der EWO-Startseite: Agents, die zuvor isoliert arbeiteten, arbeiten nun in einer Unterhaltung direkt zusammen."
   },
   "person": {
     "jobTitle": "Wissensgraph-Forscher",

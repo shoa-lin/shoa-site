@@ -268,6 +268,20 @@
   border-radius: var(--radius);
 }
 
+.featured-ewo__media--constellation {
+  max-width: 920px;
+}
+
+.featured-ewo__video--constellation {
+  aspect-ratio: 1200 / 810;
+  background: #0b3348;
+  border-color: transparent;
+}
+
+.featured-ewo__media--homepage {
+  margin-top: 1.25rem;
+}
+
 .featured-ewo--compact {
   padding-top: clamp(2.5rem, 5vw, 3.5rem);
   padding-bottom: clamp(2.5rem, 5vw, 3.5rem);
