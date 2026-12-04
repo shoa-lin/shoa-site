@@ -76,3 +76,35 @@ test("about page mentions EWO and links out without embedding the recording", as
   await expect(section.locator(".featured-ewo__cta a")).toHaveAttribute("href", "https://ewo.so/");
   await expect(section.locator("video")).toHaveCount(0);
 });
+
+const homePaths = {
+  zh: "/",
+  en: "/en/",
+  ja: "/ja/",
+  ko: "/ko/",
+  th: "/th/",
+  fr: "/fr/",
+  de: "/de/",
+  vi: "/vi/",
+} as const;
+
+for (const width of [320, 390, 768, 1280] as const) {
+  test(`${width}px home greeting stays on one line in every locale`, async ({ page }) => {
+    await page.setViewportSize({ width, height: width <= 390 ? 844 : 900 });
+    for (const [locale, path] of Object.entries(homePaths)) {
+      await page.goto(path);
+      const heading = page.locator(".home-hero__copy h1");
+      await expect(heading).toBeVisible();
+      const lines = await heading.evaluate((element) => {
+        const range = document.createRange();
+        range.selectNodeContents(element);
+        return new Set([...range.getClientRects()].map((rect) => Math.round(rect.top))).size;
+      });
+      expect(lines, `${locale} greeting wraps at ${width}px`).toBe(1);
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+      );
+      expect(overflow, `${locale} horizontal overflow at ${width}px`).toBeLessThanOrEqual(1);
+    }
+  });
+}

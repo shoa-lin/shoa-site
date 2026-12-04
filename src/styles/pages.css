@@ -20,12 +20,26 @@
 .home-hero__copy h1,
 .page-intro h1,
 .not-found h1 {
-  max-width: 13ch;
   margin: 0;
   font-size: clamp(2.4rem, 6vw, 4.2rem);
   font-weight: 700;
   line-height: var(--line-display);
   letter-spacing: 0;
+}
+
+.page-intro h1,
+.not-found h1 {
+  max-width: 13ch;
+}
+
+.home-hero__copy {
+  container-type: inline-size;
+}
+
+/* Size the greeting to the copy column so "Shoa Lin" stays on one line, including long locales. */
+.home-hero__copy h1 {
+  max-width: none;
+  font-size: clamp(1.5rem, 8cqi, 3.7rem);
 }
 
 .home-hero__intro {
