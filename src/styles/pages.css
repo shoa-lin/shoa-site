@@ -36,10 +36,11 @@
   container-type: inline-size;
 }
 
-/* Size the greeting to the copy column so "Shoa Lin" stays on one line, including long locales. */
+/* Size the greeting to the copy column so every locale stays on one line.
+   8cqi / 1.5rem min / 3.7rem max left only a few pixels for ja and ko, which wrapped on CI. */
 .home-hero__copy h1 {
   max-width: none;
-  font-size: clamp(1.5rem, 8cqi, 3.7rem);
+  font-size: clamp(1.3rem, 7cqi, 3.3rem);
 }
 
 .home-hero__intro {
