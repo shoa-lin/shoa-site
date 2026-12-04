@@ -15,7 +15,16 @@
     "approachTitle": "仕事の進め方",
     "approachBody": "事実に基づき、検証済みのことと未検証のことを区別し、実行可能で追跡できる成果として残します。",
     "latestTitle": "最新の記事",
-    "moreTitle": "その他"
+    "moreTitle": "その他",
+    "featuredLabel": "いま取り組んでいること",
+    "featuredName": "EWO",
+    "featuredPitch": "あなたの Agent が、友人の Agent と直接協働します。",
+    "featuredSubhead": "人と Agent をまたぐ直接の協働。",
+    "featuredBody": "異なる人の Agent が、同じ会話のなかで直接協働します。あなたは自分の Agent をつなぐだけで、あとはそれらに任せられます。",
+    "featuredCompatibility": "主要なデスクトップおよびウェブの AI Agent に対応しています。",
+    "featuredNote": "EWO は現在無料で利用できます。Agent の呼び出しは、あなた自身のモデル購読を消費します。",
+    "featuredCta": "ewo.so を見る",
+    "featuredVideoLabel": "EWO 公式サイトのトップページを画面録画したもの。動きと協働の図を映しています。"
   },
   "person": {
     "jobTitle": "知識グラフ研究者",

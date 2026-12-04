@@ -3,6 +3,7 @@ import { Picture } from "astro:assets";
 import { getCollection } from "astro:content";
 import portrait from "../../assets/avatar/profile.jpg";
 import ArticleCard from "../ArticleCard.astro";
+import FeaturedEwo from "../FeaturedEwo.astro";
 import { profile } from "../../data/profile";
 import { getDictionary, localeMeta, type Locale } from "../../lib/i18n";
 import { buildHomeJsonLd } from "../../lib/person";
@@ -57,6 +58,8 @@ const moreLinks = [
       />
     </div>
   </section>
+
+  <FeaturedEwo dictionary={dictionary} media={true} />
 
   <section class="editorial-section latest-writing">
     <div class="section-row-head">

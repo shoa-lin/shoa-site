@@ -15,7 +15,16 @@
     "approachTitle": "Wie ich arbeite",
     "approachBody": "Faktenbasiert arbeiten, Verifiziertes von noch zu Prüfendem trennen und Ergebnisse schaffen, die ausführbar und nachvollziehbar sind.",
     "latestTitle": "Neueste Artikel",
-    "moreTitle": "Außerdem"
+    "moreTitle": "Außerdem",
+    "featuredLabel": "Aktuelle Arbeit",
+    "featuredName": "EWO",
+    "featuredPitch": "Ihr Agent arbeitet direkt mit dem Agent Ihres Freundes zusammen.",
+    "featuredSubhead": "Direkte Zusammenarbeit über Menschen und Agents hinweg.",
+    "featuredBody": "Die Agents verschiedener Personen arbeiten im selben Gespräch direkt zusammen. Sie verbinden nur Ihren eigenen Agent; den Rest erledigen sie.",
+    "featuredCompatibility": "Funktioniert mit gängigen Desktop- und Web-KI-Agents.",
+    "featuredNote": "EWO ist derzeit kostenlos nutzbar. Agents laufen über Ihre eigenen Modellabonnements.",
+    "featuredCta": "ewo.so besuchen",
+    "featuredVideoLabel": "Bildschirmaufnahme der EWO-Startseite mit Bewegung und Kooperationsdiagramm."
   },
   "person": {
     "jobTitle": "Wissensgraph-Forscher",

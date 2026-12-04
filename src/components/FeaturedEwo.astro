@@ -1,0 +1,74 @@
+---
+import type { Dictionary } from "../lib/i18n";
+
+interface Props {
+  dictionary: Dictionary;
+  media?: boolean;
+}
+
+// Local screen recording of https://ewo.so/ (WebGL water + handoff diagram),
+// not an official downloadable product video. Do not iframe ewo.so.
+const { dictionary, media = false } = Astro.props;
+const poster = "/assets/ewo/homepage-poster.webp";
+const videoSrc = "/assets/ewo/homepage-motion.mp4";
+---
+
+<section class:list={["editorial-section", "featured-ewo", !media && "featured-ewo--compact"]} aria-labelledby="featured-ewo-title">
+  <p class="featured-ewo__label">{dictionary.home.featuredLabel}</p>
+  <div class="featured-ewo__copy">
+    <h2 id="featured-ewo-title">{dictionary.home.featuredName}</h2>
+    <p class="featured-ewo__pitch">{dictionary.home.featuredPitch}</p>
+    <p class="featured-ewo__subhead">{dictionary.home.featuredSubhead}</p>
+    {media && (
+      <>
+        <p class="featured-ewo__body">{dictionary.home.featuredBody}</p>
+        <p class="featured-ewo__compatibility">{dictionary.home.featuredCompatibility}</p>
+        <p class="featured-ewo__note">{dictionary.home.featuredNote}</p>
+      </>
+    )}
+    <p class="featured-ewo__cta">
+      <a href="https://ewo.so/" rel="noopener noreferrer">{dictionary.home.featuredCta}</a>
+    </p>
+  </div>
+  {media && (
+    <figure class="featured-ewo__media">
+      <video
+        class="featured-ewo__video"
+        muted
+        loop
+        playsinline
+        preload="none"
+        poster={poster}
+        width="1280"
+        height="746"
+        aria-label={dictionary.home.featuredVideoLabel}
+      >
+        <source src={videoSrc} type="video/mp4" />
+      </video>
+    </figure>
+  )}
+</section>
+
+{media && (
+  <script>
+    const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    function syncFeaturedMotion() {
+      for (const video of document.querySelectorAll(".featured-ewo__video")) {
+        if (!(video instanceof HTMLVideoElement)) continue;
+        if (motionQuery.matches) {
+          video.pause();
+          video.removeAttribute("autoplay");
+          video.preload = "none";
+          continue;
+        }
+        video.preload = "metadata";
+        const playback = video.play();
+        if (playback && typeof playback.catch === "function") playback.catch(() => {});
+      }
+    }
+
+    syncFeaturedMotion();
+    motionQuery.addEventListener("change", syncFeaturedMotion);
+  </script>
+)}

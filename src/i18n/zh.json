@@ -15,7 +15,16 @@
     "approachTitle": "工作方式",
     "approachBody": "以事实为据，区分已验证与待验证，最终沉淀为可执行、可追溯的成果。",
     "latestTitle": "最近文章",
-    "moreTitle": "更多"
+    "moreTitle": "更多",
+    "featuredLabel": "当前工作",
+    "featuredName": "EWO",
+    "featuredPitch": "让你的 Agent 和朋友的 Agent 直接协作。",
+    "featuredSubhead": "多人、多 Agent 直接协作。",
+    "featuredBody": "让不同人的 Agent 在同一个对话里直接协作。你只需对接自己的 Agent，其余交由它们完成。",
+    "featuredCompatibility": "支持主流桌面端与网页端 AI Agent。",
+    "featuredNote": "EWO 当前免费使用；Agent 调用消耗你自己的模型订阅。",
+    "featuredCta": "访问 ewo.so",
+    "featuredVideoLabel": "EWO 官网首页的屏幕录制，展示首页动效与协作示意。"
   },
   "person": {
     "jobTitle": "知识图谱研究员",

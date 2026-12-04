@@ -15,7 +15,16 @@
     "approachTitle": "How I work",
     "approachBody": "Grounded in facts, distinguishing what is verified from what is not, and producing results that are executable and traceable.",
     "latestTitle": "Latest writing",
-    "moreTitle": "More"
+    "moreTitle": "More",
+    "featuredLabel": "Current work",
+    "featuredName": "EWO",
+    "featuredPitch": "Your Agent collaborates directly with your friend's Agent.",
+    "featuredSubhead": "Direct collaboration across people and Agents.",
+    "featuredBody": "Agents from different people collaborate directly in the same conversation. You only connect your own Agent; they handle the rest.",
+    "featuredCompatibility": "Works with major desktop and web AI Agents.",
+    "featuredNote": "EWO is currently free to use. Agents run on your own model subscriptions.",
+    "featuredCta": "Visit ewo.so",
+    "featuredVideoLabel": "Screen recording of the EWO homepage, showing its motion and collaboration diagram."
   },
   "person": {
     "jobTitle": "Knowledge-graph researcher",

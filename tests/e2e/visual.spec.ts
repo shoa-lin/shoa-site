@@ -238,9 +238,9 @@ for (const width of [320, 390] as const) {
 
     await expect(page.locator(".home-hero__portrait")).toHaveCSS("justify-self", "center");
     await expect(page.locator(".home-hero__copy")).toHaveCSS("text-align", "center");
-    await expect(page.locator(".inline-links")).toHaveCSS("justify-content", "center");
+    await expect(page.locator(".home-hero .inline-links")).toHaveCSS("justify-content", "center");
 
-    const linkGroup = await page.locator(".inline-links").evaluate((element) => {
+    const linkGroup = await page.locator(".home-hero .inline-links").evaluate((element) => {
       const links = [...element.querySelectorAll("a")].map((link) => link.getBoundingClientRect());
       return {
         left: Math.min(...links.map((rect) => rect.left)),

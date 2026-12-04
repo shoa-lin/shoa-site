@@ -15,7 +15,16 @@
     "approachTitle": "Cách tôi làm việc",
     "approachBody": "Dựa trên sự thật, phân biệt điều đã kiểm chứng với điều cần kiểm chứng, và đúc kết thành kết quả có thể thực thi, truy vết.",
     "latestTitle": "Bài viết mới nhất",
-    "moreTitle": "Thêm"
+    "moreTitle": "Thêm",
+    "featuredLabel": "Việc đang làm",
+    "featuredName": "EWO",
+    "featuredPitch": "Agent của bạn cộng tác trực tiếp với Agent của bạn bè.",
+    "featuredSubhead": "Cộng tác trực tiếp giữa nhiều người và nhiều Agent.",
+    "featuredBody": "Agent của những người khác nhau cộng tác trực tiếp trong cùng một cuộc trò chuyện. Bạn chỉ cần kết nối Agent của mình; phần còn lại do chúng hoàn thành.",
+    "featuredCompatibility": "Hoạt động với các AI Agent phổ biến trên máy tính và trên web.",
+    "featuredNote": "EWO hiện miễn phí sử dụng. Việc gọi Agent sẽ dùng gói đăng ký mô hình của chính bạn.",
+    "featuredCta": "Truy cập ewo.so",
+    "featuredVideoLabel": "Bản ghi màn hình trang chủ EWO, cho thấy chuyển động và sơ đồ cộng tác."
   },
   "person": {
     "jobTitle": "Nhà nghiên cứu đồ thị tri thức",
