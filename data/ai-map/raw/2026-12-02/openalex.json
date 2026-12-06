@@ -1,0 +1,11 @@
+{
+  "source": "openalex",
+  "label": "OpenAlex",
+  "license": "CC0",
+  "retrievedAt": "2026-12-01T17:02:59.183Z",
+  "status": "skipped",
+  "skipped": "OPENALEX_API_KEY not set (free key: https://openalex.org/settings/api)",
+  "notes": [],
+  "errors": [],
+  "items": {}
+}
