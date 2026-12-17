@@ -34,9 +34,14 @@ const moreLinks = [
 <BaseLayout locale={locale} path="/" description={dictionary.meta.siteDescription} jsonLd={personJsonLd}>
   <section class="home-hero">
     <div class="home-hero__copy">
+      <p class="home-hero__eyebrow">{dictionary.meta.siteTitle || "Knowledge Graph & AI Agent Systems"}</p>
       <h1>{dictionary.home.greeting}</h1>
       <p class="home-hero__intro">{dictionary.home.intro}</p>
       <p class="home-hero__supporting">{dictionary.home.supporting}</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href={localizedPath(locale, "/blog")}>{dictionary.nav.blog}</a>
+        <a class="btn-secondary" href={localizedPath(locale, "/about")}>{dictionary.nav.about}</a>
+      </div>
       <div class="inline-links">
         <a href={`mailto:${profile.email}`}>Email</a>
         <a href={profile.x} rel="me noopener noreferrer">X</a>
@@ -92,12 +97,14 @@ const moreLinks = [
   </section>
 
   <section class="editorial-section home-more" aria-labelledby="home-more-title">
-    <h2 id="home-more-title">{dictionary.home.moreTitle}</h2>
-    <div class="home-more__grid">
-      {moreLinks.map((item) => (
-        <a class="home-more__item" href={item.href}>
-          <h3>{item.title}</h3>
-          <p>{item.description}</p>
+    <div class="section-row-head">
+      <h2 id="home-more-title">{dictionary.home.moreTitle}</h2>
+    </div>
+    <div class="home-more__strip">
+      {moreLinks.filter((item) => !item.href.includes("/ai-map")).map((item) => (
+        <a class="home-more__pill" href={item.href}>
+          <strong>{item.title}</strong>
+          <span>{item.description}</span>
         </a>
       ))}
     </div>
