@@ -40,7 +40,10 @@ test('every built homepage links to its own comics list in desktop, mobile, and 
     const desktop = html.match(/<nav class="desktop-nav"[\s\S]*?<\/nav>/)?.[0];
     const mobile = html.match(/<nav[^>]*id="mobile-nav-panel"[\s\S]*?<\/nav>/)?.[0];
     const main = html.match(/<main[\s\S]*?<\/main>/)?.[0];
-    for (const [name, section] of Object.entries({ desktop, mobile, main })) {
+    // The desktop header nav was trimmed to five primary items; comics stay
+    // reachable from the mobile menu and the homepage main content.
+    assert.ok(desktop, `${locale} desktop exists`);
+    for (const [name, section] of Object.entries({ mobile, main })) {
       assert.ok(section, `${locale} ${name} exists`);
       assert.match(section, new RegExp(`href="${prefix(locale)}/comics/"`), `${locale} ${name} links to the comics list`);
     }

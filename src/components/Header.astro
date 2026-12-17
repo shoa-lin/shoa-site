@@ -1,7 +1,7 @@
 ---
 import { getDictionary, type Locale } from "../lib/i18n";
 import { localizedPath } from "../lib/routes";
-import { navigationItems } from "../lib/navigation";
+import { primaryNavigationItems } from "../lib/navigation";
 import LanguageMenu from "./LanguageMenu.astro";
 import MobileNav from "./MobileNav.astro";
 import ThemeToggle from "./ThemeToggle.astro";
@@ -14,7 +14,7 @@ interface Props {
 
 const { locale, path, availableLocales } = Astro.props;
 const dictionary = getDictionary(locale);
-const items = navigationItems(locale);
+const items = primaryNavigationItems(locale);
 const isCurrent = (target: string) => target === "/" ? path === "/" : path === target || path.startsWith(`${target}/`);
 ---
 

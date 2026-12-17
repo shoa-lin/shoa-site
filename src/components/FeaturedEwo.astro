@@ -17,56 +17,57 @@ const constellationPoster = "/assets/ewo/constellation-poster.webp";
 const constellationSrc = "/assets/ewo/constellation-loop.mp4";
 ---
 
-<section class:list={["editorial-section", "featured-ewo", !media && "featured-ewo--compact"]} aria-labelledby="featured-ewo-title">
-  <p class="featured-ewo__label">{dictionary.home.featuredLabel}</p>
-  <div class="featured-ewo__copy">
-    <h2 id="featured-ewo-title">{dictionary.home.featuredName}</h2>
-    <p class="featured-ewo__pitch">{dictionary.home.featuredPitch}</p>
-    <p class="featured-ewo__subhead">{dictionary.home.featuredSubhead}</p>
-    {media && (
-      <>
-        <p class="featured-ewo__body">{dictionary.home.featuredBody}</p>
-        <p class="featured-ewo__compatibility">{dictionary.home.featuredCompatibility}</p>
-        <p class="featured-ewo__note">{dictionary.home.featuredNote}</p>
-      </>
-    )}
+<section class:list={["editorial-section", "featured-ewo", "featured-ewo--card", !media && "featured-ewo--compact"]} aria-labelledby="featured-ewo-title">
+  <div class="featured-ewo__top">
+    <div class="featured-ewo__copy">
+      <p class="featured-ewo__label">{dictionary.home.featuredLabel}</p>
+      <h2 id="featured-ewo-title">{dictionary.home.featuredName}</h2>
+      <p class="featured-ewo__pitch">{dictionary.home.featuredPitch}</p>
+      <p class="featured-ewo__subhead">{dictionary.home.featuredSubhead}</p>
+      {media && (
+        <div class="featured-ewo__meta">
+          <span>{dictionary.home.featuredCompatibility}</span>
+          <span>{dictionary.home.featuredNote}</span>
+        </div>
+      )}
+    </div>
     <p class="featured-ewo__cta">
-      <a href="https://ewo.so/" rel="noopener noreferrer">{dictionary.home.featuredCta}</a>
+      <a class="btn-primary" href="https://ewo.so/" rel="noopener noreferrer">{dictionary.home.featuredCta}</a>
     </p>
   </div>
   {media && (
-    <figure class="featured-ewo__media featured-ewo__media--homepage">
-      <video
-        class="featured-ewo__video"
-        muted
-        loop
-        playsinline
-        preload="none"
-        poster={poster}
-        width="1280"
-        height="746"
-        aria-label={dictionary.home.featuredVideoLabel}
-      >
-        <source src={videoSrc} type="video/mp4" />
-      </video>
-    </figure>
-  )}
-  {media && (
-    <figure class="featured-ewo__media featured-ewo__media--constellation">
-      <video
-        class="featured-ewo__video featured-ewo__video--constellation"
-        muted
-        loop
-        playsinline
-        preload="none"
-        poster={constellationPoster}
-        width="1200"
-        height="810"
-        aria-label={dictionary.home.featuredHandoffLabel}
-      >
-        <source src={constellationSrc} type="video/mp4" />
-      </video>
-    </figure>
+    <div class="featured-ewo__media-grid">
+      <figure class="featured-ewo__media featured-ewo__media--homepage">
+        <video
+          class="featured-ewo__video"
+          muted
+          loop
+          playsinline
+          preload="none"
+          poster={poster}
+          width="1280"
+          height="746"
+          aria-label={dictionary.home.featuredVideoLabel}
+        >
+          <source src={videoSrc} type="video/mp4" />
+        </video>
+      </figure>
+      <figure class="featured-ewo__media featured-ewo__media--constellation">
+        <video
+          class="featured-ewo__video featured-ewo__video--constellation"
+          muted
+          loop
+          playsinline
+          preload="none"
+          poster={constellationPoster}
+          width="1200"
+          height="810"
+          aria-label={dictionary.home.featuredHandoffLabel}
+        >
+          <source src={constellationSrc} type="video/mp4" />
+        </video>
+      </figure>
+    </div>
   )}
 </section>
 

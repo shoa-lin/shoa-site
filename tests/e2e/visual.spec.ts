@@ -232,23 +232,36 @@ test("home portrait remains circular at every responsive width", async ({ page }
 });
 
 for (const width of [320, 390] as const) {
-  test(`${width}px home hero centers its portrait, copy, and contact links`, async ({ page }) => {
+  test(`${width}px home hero left-aligns its portrait, copy, and contact links`, async ({ page }) => {
     await page.setViewportSize({ width, height: 844 });
     await gotoSuccessful(page, "/");
 
-    await expect(page.locator(".home-hero__portrait")).toHaveCSS("justify-self", "center");
-    await expect(page.locator(".home-hero__copy")).toHaveCSS("text-align", "center");
-    await expect(page.locator(".home-hero .inline-links")).toHaveCSS("justify-content", "center");
+    await expect(page.locator(".home-hero__portrait")).toHaveCSS("justify-self", "start");
+    await expect(page.locator(".home-hero__copy")).toHaveCSS("text-align", "left");
+    await expect(page.locator(".home-hero .inline-links")).toHaveCSS("justify-content", "flex-start");
 
-    const linkGroup = await page.locator(".home-hero .inline-links").evaluate((element) => {
-      const links = [...element.querySelectorAll("a")].map((link) => link.getBoundingClientRect());
+    const layout = await page.locator(".home-hero").evaluate((hero) => {
+      const portrait = hero.querySelector(".home-hero__portrait")!.getBoundingClientRect();
+      const heading = hero.querySelector(".home-hero__copy h1")!.getBoundingClientRect();
+      const links = [...hero.querySelectorAll(".inline-links a")].map((link) => link.getBoundingClientRect());
+      const heroBox = hero.getBoundingClientRect();
       return {
-        left: Math.min(...links.map((rect) => rect.left)),
-        right: Math.max(...links.map((rect) => rect.right)),
-        viewport: window.innerWidth,
+        portraitLeft: portrait.left,
+        headingLeft: heading.left,
+        linksLeft: Math.min(...links.map((rect) => rect.left)),
+        linksRight: Math.max(...links.map((rect) => rect.right)),
+        heroLeft: heroBox.left,
+        heroRight: heroBox.right,
+        portraitWidth: portrait.width,
+        overflow: document.documentElement.scrollWidth > window.innerWidth,
       };
     });
-    expect((linkGroup.left + linkGroup.right) / 2).toBeCloseTo(linkGroup.viewport / 2, 0);
+    expect(layout.overflow, `${width}px no horizontal overflow`).toBe(false);
+    expect(Math.abs(layout.portraitLeft - layout.headingLeft), `${width}px portrait shares the copy left edge`).toBeLessThanOrEqual(1);
+    expect(Math.abs(layout.linksLeft - layout.headingLeft), `${width}px links share the copy left edge`).toBeLessThanOrEqual(1);
+    expect(layout.portraitLeft).toBeGreaterThanOrEqual(layout.heroLeft - 1);
+    expect(layout.linksRight).toBeLessThanOrEqual(layout.heroRight + 1);
+    expect(layout.portraitWidth).toBeGreaterThan(0);
   });
 }
 
