@@ -1,0 +1,272 @@
+{
+  "source": "huggingface",
+  "label": "Hugging Face Hub API",
+  "license": "Hub metadata via public API (model licenses vary; only metadata is used)",
+  "retrievedAt": "2026-12-01T17:02:40.516Z",
+  "status": "ok",
+  "skipped": null,
+  "notes": [],
+  "errors": [],
+  "items": {
+    "black-forest-labs": {
+      "org": "black-forest-labs",
+      "fullname": "Black Forest Labs",
+      "followers": 44730,
+      "models": 43,
+      "datasets": 1,
+      "topModel": {
+        "id": "black-forest-labs/flux-3-image-klein-comfy",
+        "downloads30d": 816112,
+        "likes": 5025,
+        "createdAt": "2026-10-14T12:00:13.000Z"
+      },
+      "latestModel": {
+        "id": "black-forest-labs/hf-spaces-moderation-client",
+        "createdAt": "2026-11-16T20:20:56.000Z"
+      }
+    },
+    "wan": {
+      "org": "Wan-AI",
+      "fullname": "Wan-AI",
+      "followers": 15374,
+      "models": 27,
+      "datasets": 0,
+      "topModel": {
+        "id": "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+        "downloads30d": 443433,
+        "likes": 179,
+        "createdAt": "2025-03-01T08:39:07.000Z"
+      },
+      "latestModel": {
+        "id": "Wan-AI/Wan2.2-Animate-2-14B-Distilled-Diffusers",
+        "createdAt": "2026-08-06T06:12:58.000Z"
+      }
+    },
+    "agibot": {
+      "org": "agibot-world",
+      "fullname": "AgiBot World",
+      "followers": 642,
+      "models": 6,
+      "datasets": 12,
+      "topModel": {
+        "id": "agibot-world/GO-1",
+        "downloads30d": 265,
+        "likes": 23,
+        "createdAt": "2025-09-04T13:57:19.000Z"
+      },
+      "latestModel": {
+        "id": "agibot-world/Genie-Envisioner-Sim-v2.0",
+        "createdAt": "2026-06-24T08:07:11.000Z"
+      },
+      "topDataset": {
+        "id": "agibot-world/AgiBotWorld2026",
+        "downloads30d": 1358921,
+        "likes": 140
+      }
+    },
+    "bytedance-seed": {
+      "org": "ByteDance-Seed",
+      "fullname": "ByteDance Seed",
+      "followers": 3813,
+      "models": 63,
+      "datasets": 24,
+      "topModel": {
+        "id": "ByteDance-Seed/UI-TARS-1.5-7B",
+        "downloads30d": 228357,
+        "likes": 627,
+        "createdAt": "2025-04-16T09:40:50.000Z"
+      },
+      "latestModel": {
+        "id": "ByteDance-Seed/Cola2",
+        "createdAt": "2026-11-06T06:59:36.000Z"
+      }
+    },
+    "baidu-ernie": {
+      "org": "baidu",
+      "fullname": "BAIDU",
+      "followers": 4790,
+      "models": 43,
+      "datasets": 1,
+      "topModel": {
+        "id": "baidu/ERNIE-4.5-21B-A3B-Thinking",
+        "downloads30d": 124848,
+        "likes": 798,
+        "createdAt": "2025-09-08T14:18:31.000Z"
+      },
+      "latestModel": {
+        "id": "baidu/ERNIE-5.5-Flash-Preview-BF16",
+        "createdAt": "2026-11-23T09:01:08.000Z"
+      }
+    },
+    "meta-llama": {
+      "org": "meta-llama",
+      "fullname": "Meta Llama",
+      "followers": 89967,
+      "models": 70,
+      "datasets": 11,
+      "topModel": {
+        "id": "meta-llama/Llama-3.1-8B-Instruct",
+        "downloads30d": 3761846,
+        "likes": 9246,
+        "createdAt": "2024-07-18T08:56:00.000Z"
+      },
+      "latestModel": {
+        "id": "meta-llama/Llama-Prompt-Guard-2-86M",
+        "createdAt": "2025-04-28T07:16:35.000Z"
+      }
+    },
+    "mistral": {
+      "org": "mistralai",
+      "fullname": "Mistral",
+      "followers": 21432,
+      "models": 84,
+      "datasets": 5,
+      "topModel": {
+        "id": "mistralai/Mistral-7B-Instruct-v0.3",
+        "downloads30d": 1682246,
+        "likes": 3857,
+        "createdAt": "2024-05-22T09:57:04.000Z"
+      },
+      "latestModel": {
+        "id": "mistralai/Mistral-Multimodal-Embed-1B",
+        "createdAt": "2026-11-18T10:39:58.000Z"
+      }
+    },
+    "deepseek": {
+      "org": "deepseek-ai",
+      "fullname": "DeepSeek",
+      "followers": 155890,
+      "models": 106,
+      "datasets": 2,
+      "topModel": {
+        "id": "deepseek-ai/DeepSeek-V3.2",
+        "downloads30d": 13207405,
+        "likes": 1625,
+        "createdAt": "2025-12-01T02:34:49.000Z"
+      },
+      "latestModel": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "createdAt": "2026-10-17T02:40:38.000Z"
+      }
+    },
+    "qwen": {
+      "org": "Qwen",
+      "fullname": "Qwen",
+      "followers": 118982,
+      "models": 469,
+      "datasets": 13,
+      "topModel": {
+        "id": "Qwen/Qwen3-4B-Instruct-2507",
+        "downloads30d": 15653870,
+        "likes": 1084,
+        "createdAt": "2025-08-05T10:58:03.000Z"
+      },
+      "latestModel": {
+        "id": "Qwen/Qwen-Image-2.1-Turbo",
+        "createdAt": "2026-10-09T04:50:01.000Z"
+      }
+    },
+    "zai": {
+      "org": "zai-org",
+      "fullname": "Z.ai",
+      "followers": 23974,
+      "models": 154,
+      "datasets": 32,
+      "topModel": {
+        "id": "zai-org/GLM-5.3-Flash",
+        "downloads30d": 5699553,
+        "likes": 3384,
+        "createdAt": "2026-08-25T06:43:14.000Z"
+      },
+      "latestModel": {
+        "id": "zai-org/GLM-5.3-Flash-BF16",
+        "createdAt": "2026-08-25T06:45:05.000Z"
+      }
+    },
+    "moonshot": {
+      "org": "moonshotai",
+      "fullname": "Moonshot AI",
+      "followers": 21483,
+      "models": 20,
+      "datasets": 3,
+      "topModel": {
+        "id": "moonshotai/Kimi-K3",
+        "downloads30d": 518423,
+        "likes": 12043,
+        "createdAt": "2026-06-13T06:42:57.000Z"
+      },
+      "latestModel": {
+        "id": "moonshotai/Kimi-K3.1-Pro",
+        "createdAt": "2026-11-02T04:13:51.000Z"
+      }
+    },
+    "nvidia-cosmos": {
+      "org": "nvidia",
+      "fullname": "NVIDIA",
+      "followers": 77832,
+      "models": 1076,
+      "datasets": 368,
+      "topModel": {
+        "id": "nvidia/Cosmos3-Nano",
+        "downloads30d": 2327323,
+        "likes": 441,
+        "createdAt": "2026-03-10T23:01:40.000Z"
+      },
+      "latestModel": {
+        "id": "nvidia/cosmos3-nano-libero10-sdg-export-S5_2_s43",
+        "createdAt": "2026-10-19T21:19:46.000Z"
+      }
+    },
+    "minimax": {
+      "org": "MiniMaxAI",
+      "fullname": "MiniMax",
+      "followers": 12799,
+      "models": 24,
+      "datasets": 8,
+      "topModel": {
+        "id": "MiniMaxAI/MiniMax-H3",
+        "downloads30d": 5630177,
+        "likes": 7550,
+        "createdAt": "2026-07-28T10:45:18.000Z"
+      },
+      "latestModel": {
+        "id": "MiniMaxAI/MiniMax-H3-Image-PE",
+        "createdAt": "2026-11-08T15:35:23.000Z"
+      }
+    },
+    "tencent-hunyuan": {
+      "org": "tencent",
+      "fullname": "Tencent",
+      "followers": 14288,
+      "models": 242,
+      "datasets": 27,
+      "topModel": {
+        "id": "tencent/Hy-MT2-7B-GGUF",
+        "downloads30d": 1285995,
+        "likes": 108,
+        "createdAt": "2026-05-20T06:21:31.000Z"
+      },
+      "latestModel": {
+        "id": "tencent/Hy-Embodied-Apexio-1.0",
+        "createdAt": "2026-11-27T05:46:43.000Z"
+      }
+    },
+    "hugging-face": {
+      "org": "huggingface",
+      "fullname": "Hugging Face",
+      "followers": 111216,
+      "models": 18,
+      "datasets": 50,
+      "topModel": {
+        "id": "huggingface/autoformer-tourism-monthly",
+        "downloads30d": 65584,
+        "likes": 12,
+        "createdAt": "2023-05-08T19:21:08.000Z"
+      },
+      "latestModel": {
+        "id": "huggingface/ml-intern-models",
+        "createdAt": "2026-04-29T10:13:34.000Z"
+      }
+    }
+  }
+}
