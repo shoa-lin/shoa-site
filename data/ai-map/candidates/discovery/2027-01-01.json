@@ -1,0 +1,1144 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T07:53:43.700Z",
+  "method": "Deterministic public-API search (GitHub Search API, Hugging Face Hub API). No AI. Not applied to entries.json.",
+  "authenticated": true,
+  "options": {
+    "createdWithinDays": 183,
+    "pushedWithinDays": 30,
+    "perQuery": 30,
+    "maxGithub": 30,
+    "hfWithinDays": 90,
+    "maxHf": 15
+  },
+  "queries": [
+    {
+      "id": "ai-agent-new",
+      "signal": "fresh",
+      "q": "topic:ai-agent created:>=2026-07-02 stars:>=300",
+      "returned": 30,
+      "total": 296,
+      "error": null
+    },
+    {
+      "id": "ai-agents-new",
+      "signal": "fresh",
+      "q": "topic:ai-agents created:>=2026-07-02 stars:>=300",
+      "returned": 30,
+      "total": 617,
+      "error": null
+    },
+    {
+      "id": "coding-agent-new",
+      "signal": "fresh",
+      "q": "topic:coding-agent created:>=2026-07-02 stars:>=200",
+      "returned": 30,
+      "total": 143,
+      "error": null
+    },
+    {
+      "id": "llm-agent-new",
+      "signal": "fresh",
+      "q": "topic:llm-agent created:>=2026-07-02 stars:>=300",
+      "returned": 21,
+      "total": 21,
+      "error": null
+    },
+    {
+      "id": "agent-keyword-new",
+      "signal": "fresh",
+      "q": "\"ai agent\" in:name,description created:>=2026-07-02 stars:>=1000",
+      "returned": 30,
+      "total": 133,
+      "error": null
+    },
+    {
+      "id": "ai-agent-active",
+      "signal": "active",
+      "q": "topic:ai-agent pushed:>=2026-12-02 stars:>=10000",
+      "returned": 30,
+      "total": 65,
+      "error": null
+    },
+    {
+      "id": "coding-agent-active",
+      "signal": "active",
+      "q": "topic:coding-agent pushed:>=2026-12-02 stars:>=3000",
+      "returned": 30,
+      "total": 36,
+      "error": null
+    },
+    {
+      "id": "llm-agent-active",
+      "signal": "active",
+      "q": "topic:llm-agent pushed:>=2026-12-02 stars:>=10000",
+      "returned": 3,
+      "total": 3,
+      "error": null
+    },
+    {
+      "id": "ai-agents-active",
+      "signal": "active",
+      "q": "topic:ai-agents pushed:>=2026-12-02 stars:>=20000",
+      "returned": 30,
+      "total": 109,
+      "error": null
+    },
+    {
+      "id": "assistant-active",
+      "signal": "active",
+      "q": "topic:assistant pushed:>=2026-12-02 stars:>=20000",
+      "returned": 6,
+      "total": 6,
+      "error": null
+    },
+    {
+      "id": "coding-agent-keyword-active",
+      "signal": "active",
+      "q": "\"coding agent\" in:description pushed:>=2026-12-02 stars:>=20000",
+      "returned": 30,
+      "total": 35,
+      "error": null
+    }
+  ],
+  "excluded": {
+    "listed": 9,
+    "notProduct": 6,
+    "archivedOrFork": 0
+  },
+  "github": [
+    {
+      "repo": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "homepage": "https://openclaw.ai",
+      "owner": "openclaw",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 397223,
+      "createdAt": "2025-11-24",
+      "pushedAt": "2027-01-01",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data",
+        "personal"
+      ],
+      "matchedQueries": [
+        "assistant-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "homepage": "https://ecc.tools",
+      "owner": "affaan-m",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 332820,
+      "createdAt": "2026-01-18",
+      "pushedAt": "2027-01-01",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "productivity"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "homepage": "https://deepseek.com/harness",
+      "owner": "deepseek-ai",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 303506,
+      "createdAt": "2026-08-13",
+      "pushedAt": "2026-12-29",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "matchedQueries": [
+        "ai-agents-new",
+        "ai-agents-active"
+      ],
+      "signals": [
+        "fresh",
+        "active"
+      ]
+    },
+    {
+      "repo": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "description": "The open source coding agent.",
+      "homepage": "https://opencode.ai",
+      "owner": "anomalyco",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 238421,
+      "createdAt": "2025-04-30",
+      "pushedAt": "2027-01-01",
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [],
+      "matchedQueries": [
+        "coding-agent-keyword-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "homepage": "https://orca.dev",
+      "owner": "stablyai",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 228750,
+      "createdAt": "2026-03-17",
+      "pushedAt": "2027-01-01",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "homepage": "https://firecrawl.dev",
+      "owner": "firecrawl",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 227616,
+      "createdAt": "2024-04-15",
+      "pushedAt": "2026-12-31",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler",
+        "data-extraction",
+        "html-to-markdown"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "homepage": "https://ponytail.dev",
+      "owner": "DietrichGebert",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 223384,
+      "createdAt": "2026-06-12",
+      "pushedAt": "2026-12-14",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "homepage": "https://agpt.co",
+      "owner": "Significant-Gravitas",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 188858,
+      "createdAt": "2023-03-16",
+      "pushedAt": "2027-01-01",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "topics": [
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "ai-agent-builder",
+        "ai-agents",
+        "artificial-intelligence",
+        "automation"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e",
+      "homepage": "graphify.com",
+      "owner": "Graphify-Labs",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 167682,
+      "createdAt": "2026-04-03",
+      "pushedAt": "2026-12-30",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-search",
+        "codex",
+        "cursor"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "homepage": null,
+      "owner": "garrytan",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 146724,
+      "createdAt": "2026-03-11",
+      "pushedAt": "2027-01-01",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
+      ],
+      "matchedQueries": [
+        "ai-agents-active",
+        "coding-agent-keyword-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "homepage": "https://tasteskill.dev",
+      "owner": "Leonxlnx",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 136020,
+      "createdAt": "2026-02-19",
+      "pushedAt": "2026-12-28",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-system",
+        "frontend"
+      ],
+      "matchedQueries": [
+        "ai-agents-active",
+        "coding-agent-keyword-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "homepage": "https://impeccable.style",
+      "owner": "pbakaus",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 134789,
+      "createdAt": "2025-11-16",
+      "pushedAt": "2027-01-01",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop"
+      ],
+      "matchedQueries": [
+        "coding-agent-keyword-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "homepage": "https://agent-reach.ai",
+      "owner": "Panniantong",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 131881,
+      "createdAt": "2026-02-24",
+      "pushedAt": "2026-12-28",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code",
+        "cli",
+        "cursor"
+      ],
+      "matchedQueries": [
+        "ai-agent-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "homepage": null,
+      "owner": "earendil-works",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 130962,
+      "createdAt": "2025-08-09",
+      "pushedAt": "2026-12-31",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "matchedQueries": [
+        "coding-agent-keyword-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "homepage": "https://docs.caveman.so/caveman",
+      "owner": "JuliusBrussee",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 129792,
+      "createdAt": "2026-04-04",
+      "pushedAt": "2026-12-29",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai",
+        "anthropic",
+        "caveman",
+        "claude",
+        "claude-code",
+        "llm",
+        "meme",
+        "prompt-engineering"
+      ],
+      "matchedQueries": [
+        "coding-agent-keyword-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "homepage": "https://skills.addy.ie",
+      "owner": "addyosmani",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 127742,
+      "createdAt": "2026-02-15",
+      "pushedAt": "2026-12-30",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "skills"
+      ],
+      "matchedQueries": [
+        "coding-agent-keyword-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "homepage": "https://paperclip.ing",
+      "owner": "paperclipai",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 126010,
+      "createdAt": "2026-03-02",
+      "pushedAt": "2027-01-01",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering",
+        "ai-governance",
+        "ai-tools"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Cla",
+      "homepage": "https://claude-mem.ai",
+      "owner": "thedotmack",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 124814,
+      "createdAt": "2025-08-31",
+      "pushedAt": "2027-01-01",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic",
+        "artificial-intelligence",
+        "chromadb",
+        "claude",
+        "claude-agent-sdk"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Stealth browser infrastructure for AI agents.",
+      "homepage": "https://browser-use.com",
+      "owner": "browser-use",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 124786,
+      "createdAt": "2024-10-31",
+      "pushedAt": "2026-12-28",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "browser-agent",
+        "browser-automation",
+        "browser-infrastructure",
+        "browser-use",
+        "cdp",
+        "cloud-browser"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "homepage": "https://hyperframes.studio",
+      "owner": "heygen-com",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 117764,
+      "createdAt": "2026-03-10",
+      "pushedAt": "2027-01-01",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
+      "homepage": "https://archify.si",
+      "owner": "tt-a1i",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 116414,
+      "createdAt": "2026-04-15",
+      "pushedAt": "2027-01-01",
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis",
+        "codex",
+        "coding-agents"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "homepage": "https://geminicli.com",
+      "owner": "google-gemini",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 110502,
+      "createdAt": "2025-04-17",
+      "pushedAt": "2027-01-01",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "cli",
+        "gemini",
+        "gemini-api",
+        "mcp-client",
+        "mcp-server"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并",
+      "homepage": null,
+      "owner": "Ebony-Vinyl",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 103937,
+      "createdAt": "2026-09-24",
+      "pushedAt": "2026-12-31",
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "topics": [
+        "ai-agents",
+        "ai-gateway",
+        "deepseek",
+        "deepseek-harness",
+        "desktop-app",
+        "dsh",
+        "dsh-plugin",
+        "extension-marketplace"
+      ],
+      "matchedQueries": [
+        "ai-agents-new",
+        "ai-agents-active"
+      ],
+      "signals": [
+        "fresh",
+        "active"
+      ]
+    },
+    {
+      "repo": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free a",
+      "homepage": "https://omniroute.online",
+      "owner": "cheaper-inference",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 98515,
+      "createdAt": "2026-02-13",
+      "pushedAt": "2027-01-01",
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "a2a",
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cline",
+        "codex"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "career-ops-hq/career-ops",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie",
+      "homepage": "https://career-ops.org",
+      "owner": "career-ops-hq",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 92074,
+      "createdAt": "2026-04-04",
+      "pushedAt": "2027-01-01",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "ats",
+        "career-ops",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-plugin"
+      ],
+      "matchedQueries": [
+        "ai-agent-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "homepage": null,
+      "owner": "cloudflare",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 91562,
+      "createdAt": "2026-06-18",
+      "pushedAt": "2026-12-17",
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "matchedQueries": [
+        "coding-agent-keyword-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "unclecode/crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powe",
+      "homepage": "https://crawl4ai.com/signin/?ref=github-about",
+      "owner": "unclecode",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 89658,
+      "createdAt": "2024-05-09",
+      "pushedAt": "2026-12-25",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "crawl4ai-cloud",
+        "crawler",
+        "data-extraction",
+        "llm",
+        "markdown",
+        "mcp"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "homepage": null,
+      "owner": "mvanhorn",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 89225,
+      "createdAt": "2026-01-23",
+      "pushedAt": "2027-01-01",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "artificial-intelligence",
+        "automation",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "claude-skills",
+        "codex"
+      ],
+      "matchedQueries": [
+        "ai-agent-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of ta",
+      "homepage": "https://deerflow.tech",
+      "owner": "bytedance",
+      "ownerType": "Organization",
+      "ownerAlreadyListed": false,
+      "stars": 88430,
+      "createdAt": "2025-05-07",
+      "pushedAt": "2027-01-01",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "deep-research",
+        "harness"
+      ],
+      "matchedQueries": [
+        "ai-agents-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    },
+    {
+      "repo": "hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support",
+      "homepage": "https://hugohe3.github.io/ppt-master-examples/",
+      "owner": "hugohe3",
+      "ownerType": "User",
+      "ownerAlreadyListed": false,
+      "stars": 87974,
+      "createdAt": "2025-12-10",
+      "pushedAt": "2027-01-01",
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "aippt",
+        "office",
+        "powerpoint",
+        "powerpoint-generation",
+        "ppt",
+        "pptx",
+        "presentation"
+      ],
+      "matchedQueries": [
+        "ai-agent-active"
+      ],
+      "signals": [
+        "active"
+      ]
+    }
+  ],
+  "huggingface": [
+    {
+      "author": "TelegramMessenger",
+      "model": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "orgUrl": "https://huggingface.co/TelegramMessenger",
+      "likes": 3828,
+      "downloads30d": 0,
+      "trendingScore": 3138,
+      "pipeline": "automatic-speech-recognition",
+      "createdAt": "2026-12-17"
+    },
+    {
+      "author": "openbmb",
+      "model": "openbmb/MiniCPM-o-5_5",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "orgUrl": "https://huggingface.co/openbmb",
+      "likes": 984,
+      "downloads30d": 3182,
+      "trendingScore": 826,
+      "pipeline": "any-to-any",
+      "createdAt": "2026-12-28"
+    },
+    {
+      "author": "sand-ai",
+      "model": "sand-ai/MAGI-2",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "orgUrl": "https://huggingface.co/sand-ai",
+      "likes": 696,
+      "downloads30d": 1919,
+      "trendingScore": 551,
+      "pipeline": "text-to-video",
+      "createdAt": "2026-12-20"
+    },
+    {
+      "author": "FermionResearch",
+      "model": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "orgUrl": "https://huggingface.co/FermionResearch",
+      "likes": 1253,
+      "downloads30d": 21384,
+      "trendingScore": 536,
+      "pipeline": "text-generation",
+      "createdAt": "2026-12-23"
+    },
+    {
+      "author": "neuphonic",
+      "model": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "orgUrl": "https://huggingface.co/neuphonic",
+      "likes": 1025,
+      "downloads30d": 22587,
+      "trendingScore": 501,
+      "pipeline": "text-to-speech",
+      "createdAt": "2026-12-15"
+    },
+    {
+      "author": "meta-models",
+      "model": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "orgUrl": "https://huggingface.co/meta-models",
+      "likes": 2615,
+      "downloads30d": 115570,
+      "trendingScore": 486,
+      "pipeline": "image-text-to-text",
+      "createdAt": "2026-12-10"
+    },
+    {
+      "author": "inclusionAI",
+      "model": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "orgUrl": "https://huggingface.co/inclusionAI",
+      "likes": 673,
+      "downloads30d": 7607,
+      "trendingScore": 457,
+      "pipeline": "image-text-to-text",
+      "createdAt": "2026-12-24"
+    },
+    {
+      "author": "facebook",
+      "model": "facebook/stem-fission",
+      "url": "https://huggingface.co/facebook/stem-fission",
+      "orgUrl": "https://huggingface.co/facebook",
+      "likes": 392,
+      "downloads30d": 0,
+      "trendingScore": 291,
+      "pipeline": "audio-to-audio",
+      "createdAt": "2026-12-24"
+    },
+    {
+      "author": "riverai-org",
+      "model": "riverai-org/River-1-Base",
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "orgUrl": "https://huggingface.co/riverai-org",
+      "likes": 260,
+      "downloads30d": 0,
+      "trendingScore": 248,
+      "pipeline": "text-generation",
+      "createdAt": "2026-12-31"
+    },
+    {
+      "author": "Agnes-AI",
+      "model": "Agnes-AI/Agnes-3.1-Flash",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+      "orgUrl": "https://huggingface.co/Agnes-AI",
+      "likes": 215,
+      "downloads30d": 0,
+      "trendingScore": 205,
+      "pipeline": "image-text-to-text",
+      "createdAt": "2026-12-31"
+    },
+    {
+      "author": "vllm-sr",
+      "model": "vllm-sr/mobius-1-flash",
+      "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+      "orgUrl": "https://huggingface.co/vllm-sr",
+      "likes": 269,
+      "downloads30d": 1191,
+      "trendingScore": 173,
+      "pipeline": "zero-shot-classification",
+      "createdAt": "2026-12-28"
+    },
+    {
+      "author": "LoyalAI",
+      "model": "LoyalAI/loyal-6gb",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "orgUrl": "https://huggingface.co/LoyalAI",
+      "likes": 1325,
+      "downloads30d": 627716,
+      "trendingScore": 164,
+      "pipeline": "text-generation",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "author": "ideogram-ai",
+      "model": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "orgUrl": "https://huggingface.co/ideogram-ai",
+      "likes": 2182,
+      "downloads30d": 674653,
+      "trendingScore": 153,
+      "pipeline": "image-to-image",
+      "createdAt": "2026-12-07"
+    },
+    {
+      "author": "Alissonerdx",
+      "model": "Alissonerdx/MAGI-2-ComfyUI",
+      "url": "https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI",
+      "orgUrl": "https://huggingface.co/Alissonerdx",
+      "likes": 246,
+      "downloads30d": 0,
+      "trendingScore": 148,
+      "pipeline": "text-to-video",
+      "createdAt": "2026-12-28"
+    },
+    {
+      "author": "subash",
+      "model": "subash/H3-Vanish-Anything",
+      "url": "https://huggingface.co/subash/H3-Vanish-Anything",
+      "orgUrl": "https://huggingface.co/subash",
+      "likes": 252,
+      "downloads30d": 4106,
+      "trendingScore": 130,
+      "pipeline": "video-to-video",
+      "createdAt": "2026-12-27"
+    }
+  ],
+  "errors": []
+}
