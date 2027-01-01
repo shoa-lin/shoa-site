@@ -1,0 +1,63 @@
+{
+  "date": "2027-01-01",
+  "startedAt": "2027-01-01T07:52:42.760Z",
+  "sources": {
+    "huggingface": {
+      "status": "ok",
+      "items": 15,
+      "errors": 0,
+      "skipped": null,
+      "seconds": 7.3
+    },
+    "github": {
+      "status": "ok",
+      "items": 25,
+      "errors": 0,
+      "skipped": null,
+      "seconds": 14
+    },
+    "epochModels": {
+      "status": "ok",
+      "items": 13,
+      "errors": 0,
+      "skipped": null,
+      "seconds": 0.9
+    },
+    "epochCompanies": {
+      "status": "ok",
+      "items": 7,
+      "errors": 0,
+      "skipped": null,
+      "seconds": 0.1
+    },
+    "epochChips": {
+      "status": "ok",
+      "items": 8,
+      "errors": 0,
+      "skipped": null,
+      "seconds": 0.2
+    },
+    "secEdgar": {
+      "status": "ok",
+      "items": 5,
+      "errors": 0,
+      "skipped": null,
+      "seconds": 2.4
+    },
+    "wikidata": {
+      "status": "ok",
+      "items": 43,
+      "errors": 0,
+      "skipped": null,
+      "seconds": 2.5
+    },
+    "openalex": {
+      "status": "skipped",
+      "items": 0,
+      "errors": 0,
+      "skipped": "OPENALEX_API_KEY not set (free key: https://openalex.org/settings/api)",
+      "seconds": 0
+    }
+  },
+  "finishedAt": "2027-01-01T07:53:10.186Z"
+}
